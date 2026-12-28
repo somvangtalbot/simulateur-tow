@@ -1,6 +1,6 @@
-# Simulateur de déploiement The Old World
+# Table tactique The Old World
 
-Page web pour placer des armées de *Warhammer: The Old World* sur une table à l'échelle : socles, rangs, décors, portées en pouces et import de listes.
+Page web pour préparer ses parties de *Warhammer: The Old World* à l'échelle : import de listes d'armée, décors, formations (tirailleurs placés à la main compris), personnages, auras, sorts et portées de tir en pouces.
 
 Outil de fan non officiel, gratuit, sans lien avec Games Workshop.
 
