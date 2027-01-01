@@ -60,7 +60,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 @media(max-width:560px){#tabs{flex-wrap:wrap}#tabs button{flex:1 1 calc(50% - 4px);min-width:calc(50% - 4px);font-size:14px;overflow-wrap:normal;word-break:normal;hyphens:none;border-radius:8px;border-bottom:1px solid var(--line)}}
 #lg{display:flex;gap:6px;margin-left:auto;align-self:center}#lg button{display:inline-flex;align-items:center;gap:8px;padding:6px 10px}#lg svg{width:27px;height:18px;border-radius:2px;flex:none}#lg [aria-pressed=true]{background:var(--hot);color:#132b23;border-color:var(--hot);font-weight:700}#lgm{flex-basis:100%;margin:0}@media(max-width:640px){#lg{margin-left:0}}
 </style></head><body>
-<header><h1>Table tactique The Old World</h1><span class="mut">Préparez vos parties à l'échelle : listes d'armée, décors, formations, auras, sorts et tirs. Outil de fan non officiel. <b id="ver">Version du 28/12/2026 à 17:10</b></span><div id="lg" role="group" aria-label="Langue / Language"><button lang="fr" data-lg="fr" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg>Français</button><button lang="en" data-lg="en" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="lgk"><path d="M30 20h30v20zv20H0zH0V0zV0h30z"/></clipPath><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" clip-path="url(#lgk)" stroke="#c8102e" stroke-width="5"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button></div><p id="lgm" role="status" hidden></p></header>
+<header><h1>Table tactique The Old World</h1><span class="mut">Préparez vos parties à l'échelle : listes d'armée, décors, formations, auras, sorts et tirs. Outil de fan non officiel. <b id="ver">Version du 31/12/2026 à 16:52</b></span><div id="lg" role="group" aria-label="Langue / Language"><button lang="fr" data-lg="fr" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg>Français</button><button lang="en" data-lg="en" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="lgk"><path d="M30 20h30v20zv20H0zH0V0zV0h30z"/></clipPath><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" clip-path="url(#lgk)" stroke="#c8102e" stroke-width="5"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button></div><p id="lgm" role="status" hidden></p></header>
 <main>
 <div id="tabs" role="tablist" aria-label="Rubriques">
 <button role="tab" id="tb-t" data-tb="t" aria-controls="pa-t">1. La table</button><button role="tab" id="tb-d" data-tb="d" aria-controls="pa-d">2. Les décors<span id="dal" hidden> (à corriger)</span></button><button role="tab" id="tb-a" data-tb="a" aria-controls="pa-a">3. Les armées</button><button role="tab" id="tb-p" data-tb="p" aria-controls="pa-p">4. Déploiement et partie</button><button role="tab" id="tb-c" data-tb="c" aria-controls="pa-c">5. Simulateur de combat</button><button role="tab" id="tb-s" data-tb="s" aria-controls="pa-s">6. Sauvegardes</button></div>
@@ -85,6 +85,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 <div class="pa" id="pa-d" data-p="d" role="tabpanel" aria-labelledby="tb-d"><div class="row"><label class="f">Décors<select id="tsel"></select></label><button id="tadd">Poser</button><button id="tlib">Choisir en photo</button><label class="f">Tirage<select id="tgs"><option value="">Équilibré</option><option value="w">Wasteland, 2D6</option><option value="s">Shadowlands, 2D6</option></select></label><button id="trn">Tirer au hasard</button><button id="trm">Tout retirer</button><label class="ck"><input type="checkbox" id="tlk">Verrouiller les décors</label></div></div>
 <div class="bar" role="group" aria-label="Outils de la carte"><button id="undo">Annuler</button><button id="redo">Rétablir</button>
 <button id="ruler" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V9.5a6.5 6.5 0 0 1 13 0V17zM16 17h6v3M22 17v-2"/><circle cx="9.5" cy="10" r="2.6"/><path d="M6 17v-2.4M9.5 17v-2.4M13 17v-2.4"/></svg><span>Règle</span></button><button id="rdel" hidden>Effacer les règles</button>
+<button id="gab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="1.6"/></svg><span>Gabarit</span></button>
 <button id="zin" aria-label="Zoom avant"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15.2 15.2 21.5 21.5M10 7v6M7 10h6"/></svg><span>Zoom +</span></button><button id="zout" aria-label="Zoom arrière"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15.2 15.2 21.5 21.5M7 10h6"/></svg><span>Zoom −</span></button><button id="zall">Toute la table</button><button id="zfa" aria-expanded="false" aria-controls="zfp">Zones affichées</button></div>
 <div id="zfp" role="group" aria-label="Familles de zones affichées sur la carte" hidden></div>
 <div id="ptb" class="row" data-p="a t d c" hidden></div>
@@ -157,19 +158,19 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [0,"Dragon Ogre Shaggoth","Shaggoth Dragon-Ogre",50,75,10,[7,6,6,5,6,4,5,9],6,7,0,0],
 [0,"Chaos Giant","Géant du Chaos",50,75,11,[6,3,6,7,6,2,0,10],6,7,0,0],
 [0,"Chaos Trolls","Trolls du Chaos",40,40,2,[6,3,5,4,3,2,3,6],6,5,0,0],
-[0,"Chaos Spawn","Rejeton du Chaos",40,40,2,[2,3,4,5,3,3,6,10],5,7,0,0],
-[0,"Gigantic Spawn of Chaos","Rejeton Gigantesque du Chaos",60,100,11,[3,3,6,6,6,3,6,10],5,7,0,1],
+[0,"Chaos Spawn","Rejeton du Chaos",50,50,2,[2,3,4,5,3,3,6,10],5,7,0,0],
+[0,"Gigantic Spawn of Chaos","Rejeton Gigantesque du Chaos",60,100,11,[3,3,6,6,6,3,6,10],5,7,0,0],
 [1,"Sorcerer-Prophet","Sorcier-Prophète",25,25,1,[3,5,4,5,3,2,3,10],5,7,1,0],
 [1,"Daemonsmith Sorcerer","Forgeron-Démoniste",25,25,1,[3,4,4,4,2,2,2,9],5,7,1,0],
 [1,"Infernal Castellan","Châtelain Infernal",25,25,1,[3,6,5,5,3,3,4,10],5,7,1,0],
 [1,"Infernal Seneschal","Sénéchal Infernal",25,25,1,[3,5,4,5,2,2,3,9],5,7,1,0],
 [1,"Bull Centaur Taur'ruk","Taur’ruk Centaure-Taureau",50,75,6,[7,5,5,5,4,4,4,9],5,7,1,0],
 [1,"Hobgoblin Khan","Khan Hobgobelin",25,25,0,[4,5,4,4,2,5,3,7],7,7,1,0],
-[1,"Black Orc Warboss","Chef de Guerre Orque Noir",25,25,1,[4,7,5,5,3,6,4,9],4,7,1,0],
-[1,"Black Orc Bigboss","Grand Chef Orque Noir",25,25,1,[4,6,4,5,2,5,3,8],4,7,1,0],
+[1,"Black Orc Warboss","Chef de Guerre Orque Noir",30,30,1,[4,7,5,5,3,6,4,9],4,7,1,0],
+[1,"Black Orc Bigboss","Grand Chef Orque Noir",30,30,1,[4,6,4,5,2,5,3,8],4,7,1,0],
 [1,"Infernal Guard","Garde Infernale",25,25,1,[3,4,4,4,1,2,1,9],5,7,0,0],
 [1,"Hobgoblin Cutthroats","Coupe-jarrets Hobgobelins",25,25,0,[4,3,3,3,1,3,1,4],7,7,0,0],
-[1,"Black Orc Mob","Bande d’Orques Noirs",25,25,1,[4,4,4,4,1,3,1,8],4,7,0,0],
+[1,"Black Orc Mob","Bande d’Orques Noirs",30,30,1,[4,4,4,4,1,3,1,8],4,7,0,0],
 [1,"Infernal Ironsworn","Jurefers Infernaux",25,25,1,[3,5,4,4,1,2,2,9],4,7,0,0],
 [1,"Sneaky Gits","Assassins Hobgobelins",25,25,0,[4,4,3,3,1,4,1,5],7,7,0,0],
 [1,"K'daai Fireborn","K’daai Rejetons de Feu",40,40,2,[6,4,5,4,2,4,3,7],7,5,0,0],
@@ -180,8 +181,8 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [1,"Hobgoblin Bolt Thrower","Baliste Hobgobeline",50,50,12,[4,3,3,4,3,3,2,6],6,7,0,0],
 [1,"Hobgoblin Wolf Riders","Chevaucheurs de Loups Hobgobelins",25,50,4,[9,3,3,3,1,3,1,6],5,7,0,0],
 [1,"Dreadquake Mortar","Mortier Trembleffroi",50,75,12,[3,3,3,7,4,2,3,9],5,7,0,1],
-[1,"Hellcannon","Canon Apocalypse",60,100,11,[3,4,5,6,5,1,5,4],7,6,0,1],
-[1,"Chaos Giant","Géant du Chaos",60,100,11,[6,3,6,7,6,2,0,10],6,7,0,1],
+[1,"Hellcannon","Canon Apocalypse",100,150,11,[3,4,5,6,5,1,5,4],7,6,0,0],
+[1,"Chaos Giant","Géant du Chaos",50,75,11,[6,3,6,7,6,2,0,10],6,7,0,0],
 [2,"Daemon Prince","Prince Démon",50,50,2,[6,7,6,5,4,7,5,9],6,7,1,0],
 [2,"Bloodthirster","Buveur de Sang",100,150,11,[8,10,6,6,6,7,6,9],5,7,1,0],
 [2,"Daemonic Herald of Khorne","Héraut Démoniaque de Khorne",30,30,1,[5,7,5,4,2,6,3,8],6,7,1,0],
@@ -233,8 +234,8 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [3,"Harpies","Harpies",25,25,0,[5,3,3,3,1,5,2,6],7,7,0,0],
 [3,"Black Guard of Naggarond","Garde Noire de Naggarond",25,25,0,[5,5,3,3,1,5,1,9],4,7,0,0],
 [3,"Cold One Knights","Chevaliers sur Sang-froid",30,60,5,[7,5,4,4,1,5,1,9],5,7,0,0],
-[3,"Scourgerunner Chariots","Chars à Courre",50,100,8,[9,4,4,4,4,4,1,8],7,7,0,1],
-[3,"Cold One Chariot","Char à Sang-froid",50,100,9,[7,5,5,5,4,5,1,9],7,7,0,1],
+[3,"Scourgerunner Chariots","Chars à Courre",50,100,8,[9,4,4,4,4,4,1,8],7,7,0,0],
+[3,"Cold One Chariot","Char à Sang-froid",50,100,9,[7,5,5,5,4,5,1,9],7,7,0,0],
 [3,"War Hydra","Hydre de Guerre",60,100,11,[6,4,5,5,5,3,2,6],7,5,0,0],
 [3,"Kharibdyss","Kharibdyss",60,100,11,[6,5,7,5,5,3,5,6],7,7,0,0],
 [3,"Sisters of Slaughter","Sœurs du Massacre",25,25,0,[5,5,3,3,1,6,2,9],7,7,0,0],
@@ -242,7 +243,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [3,"Bloodwrack Medusas","Méduses Incarnates",40,40,10,[7,5,4,4,4,5,3,7],6,7,0,0],
 [3,"Doomfire Warlocks","Conjurateurs du Feu Maudit",30,60,4,[9,4,4,3,1,5,1,8],7,7,0,0],
 [3,"Reaper Bolt Thrower","Baliste Faucheuse",50,50,12,[5,4,3,6,2,4,2,8],6,7,0,0],
-[3,"Merwyrm","Wyrm des Mers",60,100,11,[6,6,6,6,6,3,4,8],5,7,0,1],
+[3,"Merwyrm","Wyrm des Mers",60,100,11,[6,6,6,6,6,3,4,8],5,7,0,0],
 [4,"King","Roi",25,25,1,[3,7,4,5,3,4,4,10],4,7,1,0],
 [4,"Thane","Thane",25,25,1,[3,6,4,5,2,3,3,9],4,7,1,0],
 [4,"Anvil of Doom","Enclume du Destin",50,75,12,[3,6,4,7,5,3,5,9],5,7,1,1],
@@ -276,7 +277,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [4,"Irondrakes","Dracs de Fer",25,25,1,[3,4,4,4,1,2,1,9],4,7,0,0],
 [4,"Gyrobomber","Gyrobombardier",50,50,10,[1,4,4,5,4,2,2,9],4,7,0,0],
 [4,"Organ Gun","Canon-orgue",50,50,12,[3,3,3,7,3,2,3,9],6,7,0,0],
-[4,"Flame Cannon","Canon à Flammes",50,50,12,[3,3,3,6,3,2,3,9],6,7,0,0],
+[4,"Flame Cannon","Canon à Flammes",50,75,12,[3,3,3,6,3,2,3,9],6,7,0,0],
 [4,"Goblin-Hewer","Faucheuse de Gobelins",50,75,12,[3,4,3,6,3,2,2,10],7,7,0,0],
 [4,"Imperial Dwarf Mercenaries","Mercenaires Nains Impériaux",25,25,1,[3,4,3,4,1,2,1,9],6,7,0,0],
 [4,"Prince Ulther's Dragon Company","Compagnie Dragon du Prince Ulther",25,25,1,[3,5,4,5,2,2,3,10],5,7,0,0],
@@ -317,8 +318,8 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [5,"Empire Greatswords","Joueurs d’Épée de l’Empire",25,25,0,[4,4,4,3,1,3,1,8],4,7,0,0],
 [5,"Teutogen Guard","Garde Teutogène",25,25,1,[4,4,3,4,1,3,1,8],4,7,0,0],
 [5,"Pistoliers","Pistoliers",30,60,4,[8,3,3,3,1,3,1,6],5,7,0,0],
-[5,"Great Cannon","Grand Canon",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,1],
-[5,"Mortar","Mortier",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,1],
+[5,"Great Cannon","Grand Canon",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,0],
+[5,"Mortar","Mortier",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,0],
 [5,"Empire War Wagon","Chariot de Guerre de l’Empire",60,100,9,[7,3,5,5,6,3,1,8],7,7,0,0],
 [5,"Inner Circle Knights","Chevaliers du Cercle Intérieur",30,60,5,[7,4,4,3,1,4,1,9],3,7,0,0],
 [5,"Demigryph Knights","Chevaliers Demigriffons",50,75,6,[7,4,4,4,3,4,1,8],4,7,0,0],
@@ -330,12 +331,12 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [5,"Empire Road Wardens","Patrouilleurs Ruraux de l’Empire",30,60,4,[8,3,3,3,1,3,1,7],5,7,0,0],
 [5,"Steam Tank","Tank à Vapeur",60,100,9,[4,3,6,7,10,3,1,8],7,7,0,0],
 [5,"Flagellants","Flagellants",25,25,0,[4,3,3,4,1,3,1,5],7,7,0,0],
-[5,"Helblaster Volley Gun","Canon à Répétition Feu d’Enfer",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,1],
-[5,"Helstorm Rocket Battery","Batterie Tonnerre de Feu",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,1],
+[5,"Helblaster Volley Gun","Canon à Répétition Feu d’Enfer",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,0],
+[5,"Helstorm Rocket Battery","Batterie Tonnerre de Feu",50,75,12,[4,3,3,6,3,3,3,7],7,7,0,0],
 [5,"Imperial Ogres","Ogres Impériaux",40,40,2,[6,3,4,4,3,2,3,7],6,7,0,0],
 [6,"Miao Ying","Miao Ying",25,25,1,[4,7,4,4,7,7,4,10],4,7,1,0],
-[6,"Shugengan Lord","Seigneur Shugengan",50,50,10,[8,6,4,5,7,6,4,9],6,7,1,1],
-[6,"Shugengan General","Général Shugengan",50,50,10,[8,5,4,5,6,5,3,8],6,7,1,1],
+[6,"Shugengan Lord","Seigneur Shugengan",60,100,10,[8,6,4,5,7,6,4,9],6,7,1,0],
+[6,"Shugengan General","Général Shugengan",60,100,10,[8,5,4,5,6,5,3,8],6,7,1,0],
 [6,"Lord Magistrate","Seigneur Magistrat",25,25,0,[4,5,3,3,3,4,2,9],6,7,1,0],
 [6,"Supreme Astromancer","Astromancien Suprême",25,25,0,[4,3,3,3,3,3,2,8],7,7,1,0],
 [6,"Strategist","Stratège",25,25,0,[4,4,3,3,2,3,1,9],6,7,1,0],
@@ -345,11 +346,11 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [6,"Peasant Levy","Levées Paysannes",25,25,0,[4,2,3,3,1,3,1,5],7,7,0,0],
 [6,"Jade Warriors","Guerriers de Jade",25,25,1,[4,4,3,3,1,3,1,8],5,7,0,0],
 [6,"Jade Lancers","Lanciers de Jade",30,60,5,[7,4,3,3,1,3,1,8],4,7,0,0],
-[6,"Cathayan Grand Cannon","Grand Canon Cathayen",50,75,12,[4,3,3,6,3,3,3,7],6,7,0,1],
-[6,"Fire Rain Rocket Battery","Batterie de Fusées Pluie de Feu",50,75,12,[4,3,3,6,3,3,3,7],6,7,0,1],
-[6,"Cathayan Sentinel","Sentinelle Cathayenne",60,100,11,[6,5,6,6,6,3,3,10],5,7,0,1],
-[6,"Sky Lantern","Lanterne Céleste",50,100,9,[1,3,5,4,7,3,1,8],7,7,0,1],
-[6,"Crane Gunner Teams","Équipes de Canons Grues",25,25,0,[4,3,3,3,2,3,2,7],5,7,0,0],
+[6,"Cathayan Grand Cannon","Grand Canon Cathayen",60,100,12,[4,3,3,6,3,3,3,7],6,7,0,0],
+[6,"Fire Rain Rocket Battery","Batterie de Fusées Pluie de Feu",60,100,12,[4,3,3,6,3,3,3,7],6,7,0,0],
+[6,"Cathayan Sentinel","Sentinelle Cathayenne",100,150,11,[6,5,6,6,6,3,3,10],5,7,0,0],
+[6,"Sky Lantern","Lanterne Céleste",100,100,9,[1,3,5,4,7,3,1,8],7,7,0,0],
+[6,"Crane Gunner Teams","Équipes de Canons Grues",25,50,0,[4,3,3,3,2,3,2,7],5,7,0,0],
 [6,"Iron Hail Gunners","Fusiliers Grêle de Fer",25,25,0,[4,3,3,3,1,3,1,7],6,7,0,0],
 [7,"Prince","Prince",25,25,0,[5,7,4,3,3,6,4,10],6,7,1,0],
 [7,"Noble","Noble",25,25,0,[5,6,4,3,2,5,3,9],6,7,1,0],
@@ -375,8 +376,8 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [7,"Swordmasters of Hoeth","Maîtres des Épées de Hoeth",25,25,0,[5,6,3,3,1,6,1,8],5,7,0,0],
 [7,"Phoenix Guard","Garde Phénix",25,25,1,[5,5,3,3,1,5,1,9],4,7,0,0],
 [7,"Shadow Warriors","Guerriers Fantômes",25,25,0,[5,5,3,3,1,5,1,8],6,7,0,0],
-[7,"Tiranoc Chariots","Chars de Tiranoc",50,100,8,[9,4,5,4,4,4,1,8],7,7,0,1],
-[7,"Lion Chariot of Chrace","Char à Lions de Chrace",50,100,9,[8,5,5,4,4,4,1,8],7,7,0,1],
+[7,"Tiranoc Chariots","Chars de Tiranoc",50,100,8,[9,4,5,4,4,4,1,8],7,7,0,0],
+[7,"Lion Chariot of Chrace","Char à Lions de Chrace",50,100,9,[8,5,5,4,4,4,1,8],7,7,0,0],
 [7,"Lothern Skycutter","Cotre Volant de Lothern",60,100,9,[2,4,5,4,4,4,1,8],7,7,0,0],
 [7,"War Lions","Lions de Guerre",25,50,7,[8,5,4,4,1,4,2,7],7,7,0,0],
 [7,"Flamespyre Phoenix","Phénix Spire-de-feu",50,100,10,[2,5,5,5,5,4,3,7],5,7,0,0],
@@ -394,7 +395,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [8,"Outcast Wizard","Mage Proscrit",25,25,0,[4,3,3,3,2,3,1,7],7,7,1,0],
 [8,"The Green Knight","Le Chevalier de Sinople",30,60,5,[8,7,4,4,4,6,4,9],3,7,1,0],
 [8,"Sir Cecil Gastonne","Sire Cecil Gastonne",25,25,0,[4,7,4,4,3,5,4,9],4,7,1,0],
-[8,"Lady Élisse Duchaard","Dame Élisse Duchaard",50,75,6,[10,4,3,4,5,3,2,8],7,7,1,1],
+[8,"Lady Élisse Duchaard","Dame Élisse Duchaard",40,60,6,[10,4,3,4,5,3,2,8],7,7,1,0],
 [8,"Men-at-Arms","Hommes d’Armes",25,25,0,[4,2,3,3,1,3,1,5],6,7,0,0],
 [8,"Peasant Bowmen","Paysans Archers",25,25,0,[4,2,3,3,1,3,1,7],7,7,0,0],
 [8,"Knights of the Realm on Foot","Chevaliers du Royaume à Pied",25,25,1,[4,4,3,3,1,3,1,8],5,7,0,0],
@@ -407,7 +408,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [8,"Mounted Yeomen","Sergents montés",25,50,4,[8,3,3,3,1,3,1,6],7,7,0,0],
 [8,"Squires","Écuyers",25,25,0,[4,3,3,3,1,3,1,7],7,7,0,0],
 [8,"Grail Knights","Chevaliers du Graal",30,60,5,[8,6,4,4,1,5,2,9],4,7,0,0],
-[8,"Field Trebuchet","Trébuchet de Campagne",50,75,12,[4,2,3,7,3,3,4,6],7,7,0,1],
+[8,"Field Trebuchet","Trébuchet de Campagne",60,100,12,[4,2,3,7,3,3,4,6],7,7,0,0],
 [8,"Border Princes Brigands","Brigands des Principautés Frontalières",25,25,0,[4,3,3,3,1,3,1,6],6,7,0,0],
 [8,"Border Princes Bombard","Bombarde des Principautés Frontalières",50,50,12,[4,3,3,7,3,3,3,7],6,7,0,0],
 [9,"Slann Mage-Priest","Prêtre-Mage Slann",50,50,10,[2,2,3,4,5,2,1,9],7,7,1,0],
@@ -457,12 +458,12 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [11,"Orc Bigboss","Grand Chef Orque",30,30,0,[4,5,4,5,2,4,3,7],6,7,1,0],
 [11,"Orc Weirdnob","Bizarnob Orque",30,30,0,[4,4,4,5,3,4,2,8],7,7,1,0],
 [11,"Orc Weirdboy","Bizarboy Orque",30,30,0,[4,3,3,4,2,3,1,7],7,7,1,0],
-[11,"Goblin Warboss","Chef de Guerre Gobelin",30,30,0,[4,5,4,4,3,5,4,7],7,7,1,0],
-[11,"Goblin Bigboss","Grand Chef Gobelin",30,30,0,[4,4,4,4,2,4,3,6],7,7,1,0],
+[11,"Goblin Warboss","Chef de Guerre Gobelin",25,25,0,[4,5,4,4,3,5,4,7],7,7,1,0],
+[11,"Goblin Bigboss","Grand Chef Gobelin",25,25,0,[4,4,4,4,2,4,3,6],7,7,1,0],
 [11,"Goblin Oddnob","Zarbnob Gobelin",25,25,0,[4,4,3,4,3,4,2,7],7,7,1,0],
 [11,"Goblin Oddgit","Zarbzig Gobelin",25,25,0,[4,3,3,3,2,3,1,6],7,7,1,0],
-[11,"Night Goblin Warboss","Chef de Guerre Gobelin de la Nuit",30,30,0,[4,5,4,4,3,5,4,6],7,7,1,0],
-[11,"Night Goblin Bigboss","Grand Chef Gobelin de la Nuit",30,30,0,[4,4,4,4,2,4,3,5],7,7,1,0],
+[11,"Night Goblin Warboss","Chef de Guerre Gobelin de la Nuit",25,25,0,[4,5,4,4,3,5,4,6],7,7,1,0],
+[11,"Night Goblin Bigboss","Grand Chef Gobelin de la Nuit",25,25,0,[4,4,4,4,2,4,3,5],7,7,1,0],
 [11,"Night Goblin Oddnob","Zarbnob Gobelin de la Nuit",25,25,0,[4,4,3,4,3,4,2,6],7,7,1,0],
 [11,"Night Goblin Oddgit","Zarbzig Gobelin de la Nuit",25,25,0,[4,3,3,3,2,3,1,5],7,7,1,0],
 [11,"Kiknik Toofsnatcha","Kiknik Toofsnatcha",25,50,4,[4,5,4,4,3,5,4,8],5,7,1,0],
@@ -486,7 +487,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [11,"Orc Boar Chariot","Char à Sangliers Orque",50,100,9,[7,3,5,5,4,3,1,7],7,7,0,0],
 [11,"Goblin Wolf Chariots","Chars à Loups Gobelins",50,100,8,[9,2,5,4,3,3,1,6],7,7,0,0],
 [11,"Snotling Pump Wagons","Chariots à Pompe Snotlings",50,75,8,[2,2,4,4,3,3,1,4],7,7,0,0],
-[11,"Goblin Bolt Throwa","Baliste Gobeline",50,75,12,[4,2,3,5,3,3,3,4],7,7,0,1],
+[11,"Goblin Bolt Throwa","Baliste Gobeline",50,50,12,[4,2,3,5,3,3,3,4],7,7,0,0],
 [11,"Giant","Géant",50,75,11,[6,3,6,7,6,2,0,10],6,7,0,0],
 [11,"Doom Diver Catapult","Catapulte à Plongeurs de la Mort",50,75,12,[4,2,3,5,3,3,3,4],7,7,0,0],
 [11,"Goblin Rock Lobber","Lance-rocs Gobelin",60,100,12,[4,2,3,6,4,3,3,4],7,7,0,0],
@@ -504,7 +505,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [12,"Clanrats","Guerriers des clans",25,25,0,[5,3,3,3,1,4,1,4],6,7,0,0],
 [12,"Weapon Team","Équipes d’armes",25,50,0,[5,3,3,3,2,3,2,4],6,7,0,0],
 [12,"Rat Swarms","Nuées de rats",40,40,3,[6,2,2,2,5,4,5,4],7,7,0,0],
-[12,"Giant Rats","Rats Géants",25,50,7,[6,2,2,3,1,4,1,3],7,7,0,0],
+[12,"Giant Rats","Rats Géants",25,25,7,[6,2,2,3,1,4,1,3],7,7,0,0],
 [12,"Night Runners","Coureurs Nocturnes",25,25,0,[6,3,3,3,1,5,1,5],7,7,0,0],
 [12,"Gutter Runners","Coureurs d’Égouts",25,25,0,[6,4,3,3,1,5,1,7],7,7,0,0],
 [12,"Rat Ogres","Rat-ogres",50,50,2,[6,4,5,4,3,4,3,5],5,7,0,0],
@@ -611,19 +612,19 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 [15,"Chaos Ogres","Ogres du Chaos",40,40,2,[6,3,4,4,3,2,3,7],5,7,0,0],
 [15,"Chaos Trolls","Trolls du Chaos",40,40,2,[6,3,5,4,3,2,3,6],6,5,0,0],
 [15,"Chaos Spawn","Rejeton du Chaos",50,50,2,[2,3,4,5,3,3,6,10],5,7,0,0],
-[15,"Dragon Ogres","Dragons Ogres",40,40,6,[7,4,5,4,4,2,3,8],6,7,0,0],
+[15,"Dragon Ogres","Dragons Ogres",50,75,6,[7,4,5,4,4,2,3,8],6,7,0,0],
 [15,"Chimera","Chimère",60,100,10,[6,4,6,5,5,3,6,5],5,7,0,0],
 [15,"Skin Wolves","Loups Écorcheurs",50,50,2,[7,5,4,4,3,4,3,7],7,5,0,0],
 [15,"Marauder Tribe Huscarls","Housecarls de Tribu Maraudeurs",30,60,4,[4,4,3,4,1,3,1,7],6,7,0,0],
 [15,"Gorebeast Chariot","Char Éventreur",60,100,9,[6,5,5,5,4,4,1,8],7,7,0,0],
-[15,"Chaos Giant","Géant du Chaos",60,100,11,[6,3,6,7,6,2,0,10],6,7,0,1],
-[15,"Dragon Ogre Shaggoth","Shaggoth Dragon-Ogre",40,40,10,[7,6,6,5,6,4,5,9],6,7,0,0],
+[15,"Chaos Giant","Géant du Chaos",50,75,11,[6,3,6,7,6,2,0,10],6,7,0,0],
+[15,"Dragon Ogre Shaggoth","Shaggoth Dragon-Ogre",50,75,10,[7,6,6,5,6,4,5,9],6,7,0,0],
 [15,"Hellcannon","Canon Apocalypse",100,150,11,[3,4,5,6,5,1,5,4],7,6,0,0],
 [15,"Gigantic Spawn of Chaos","Rejeton Gigantesque du Chaos",60,100,11,[3,3,6,6,6,3,6,10],5,7,0,0],
-[15,"Warpfire Dragon","Dragon de Maleflamme",60,100,11,[6,6,6,6,6,3,5,8],4,5,0,1],
+[15,"Warpfire Dragon","Dragon de Maleflamme",60,100,11,[6,6,6,6,6,3,5,8],4,5,0,0],
 [15,"Minotaur Herd","Harde de Minotaures",40,40,2,[6,4,5,4,3,3,3,7],6,7,0,0],
-[15,"Cygor","Cygor",60,100,11,[7,2,6,6,6,3,4,8],6,7,0,1],
-[15,"Ghorgon","Ghorgon",60,100,11,[7,4,6,7,6,4,5,9],6,6,0,1],
+[15,"Cygor","Cygor",60,100,11,[7,2,6,6,6,3,4,8],6,7,0,0],
+[15,"Ghorgon","Ghorgon",60,100,11,[7,4,6,7,6,4,5,9],6,6,0,0],
 [16,"Glade Lord","Seigneur Sylvain",25,25,0,[5,7,4,3,3,6,4,10],6,7,1,0],
 [16,"Glade Captain","Capitaine Sylvain",25,25,0,[5,6,4,3,2,5,3,9],6,7,1,0],
 [16,"Spellweaver","Tisseur de Charmes",25,25,0,[5,4,3,3,3,4,2,8],7,7,1,0],
@@ -677,9 +678,9 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Lammasu","Lammasu",50,75,0,6,0],
 ["Giant Wolf","Loup Géant",25,50,0,9,0],
 ["War Boar","Sanglier",30,60,0,7,0],
-["Boar Chariot","Char à Sangliers",50,100,0,7,1],
-["Black Orc Boar Chariot","Char à Sangliers Orque Noir",50,100,0,7,1],
-["Wyvern","Vouivre",50,50,0,4,1],
+["Boar Chariot","Char à Sangliers",50,100,0,7,0],
+["Black Orc Boar Chariot","Char à Sangliers Orque Noir",50,100,0,7,0],
+["Wyvern","Vouivre",50,100,0,4,0],
 ["Juggernaut of Khorne","Juggernaut de Khorne",50,75,0,7,0],
 ["Blood Throne of Khorne","Trône de Sang de Khorne",50,100,0,7,0],
 ["Palanquin of Nurgle","Palanquin de Nurgle",50,50,0,4,0],
@@ -691,11 +692,11 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Burning Chariot of Tzeentch","Char Incendiaire de Tzeentch",50,100,0,1,0],
 ["Dark Steed","Coursier Noir",30,60,0,9,0],
 ["Cold One","Sang-froid",30,60,0,7,0],
-["Cold One Chariot","Char à Sang-froid",50,100,0,7,1],
+["Cold One Chariot","Char à Sang-froid",50,100,0,7,0],
 ["Black Dragon","Dragon Noir",60,100,1,6,0],
 ["Manticore","Manticore",60,100,1,7,0],
 ["Dark Pegasus","Pégase Noir",40,60,0,8,0],
-["Scourgerunner Chariot","Char à Courre",50,100,0,9,1],
+["Scourgerunner Chariot","Char à Courre",50,100,0,9,0],
 ["Cauldron of Blood","Chaudron de Sang",60,100,1,2,0],
 ["Oathstone","Pierre de Serment",30,60,0,7,0],
 ["Shieldbearers","Porteurs de Bouclier",50,50,0,3,0],
@@ -707,16 +708,16 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Imperial Griffon","Griffon Impérial",60,100,1,6,0],
 ["War Altar of Sigmar","Autel de Guerre de Sigmar",60,100,1,7,0],
 ["Empire War Wagon","Chariot de Guerre de l’Empire",60,100,1,7,0],
-["Great Spirit Longma","Grand Esprit Longma",30,60,0,7,0],
-["Sky Lantern","Lanterne Céleste",50,100,0,1,1],
+["Great Spirit Longma","Grand Esprit Longma",60,100,0,7,0],
+["Sky Lantern","Lanterne Céleste",100,100,0,1,0],
 ["Cathayan Horse","Cheval Cathayen",30,60,0,7,0],
 ["Cathayan Warhorse","Destrier Cathayen",30,60,0,7,0],
 ["Elven Steed","Coursier Elfique",30,60,0,9,0],
 ["Barded Elven Steed","Coursier Elfique Caparaçonné",30,60,0,8,0],
 ["Great Eagle","Grand Aigle",50,50,0,2,0],
-["Tiranoc Chariot","Char de Tiranoc",50,100,0,9,1],
+["Tiranoc Chariot","Char de Tiranoc",50,100,0,9,0],
 ["Lothern Skycutter","Cotre Volant de Lothern",60,100,1,2,0],
-["Lion Chariot of Chrace","Char à Lions de Chrace",50,100,0,8,1],
+["Lion Chariot of Chrace","Char à Lions de Chrace",50,100,0,8,0],
 ["Flamespyre Phoenix","Phénix Spire-de-feu",50,100,0,2,0],
 ["Sun Dragon","Dragon Solaire",60,100,1,6,0],
 ["Frostheart Phoenix","Phénix Cœur-de-Givre",50,100,0,2,0],
@@ -726,8 +727,8 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Unicorn","Licorne",40,60,0,10,0],
 ["Bretonnian Warhorse","Destrier Bretonnien",30,60,0,8,0],
 ["Barded Pegasus","Pégase Caparaçonné",40,60,0,7,0],
-["Royal Pegasus","Pégase Royal",50,50,0,8,1],
-["Hippogryph","Hippogriffe",50,50,0,7,1],
+["Royal Pegasus","Pégase Royal",50,50,0,8,0],
+["Hippogryph","Hippogriffe",50,50,0,7,0],
 ["Warhorse","Destrier",30,60,0,8,0],
 ["Carnosaur","Carnosaure",50,100,1,7,0],
 ["Ancient Stegadon","Stégadon Ancestral",60,100,1,6,0],
@@ -740,7 +741,7 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Wolf Chariot","Char à Loups",50,100,0,9,0],
 ["Arachnarok Spider","Arachnarok",100,150,1,7,0],
 ["Giant Cave Squig","Squig des Cavernes Géant",50,50,0,3,0],
-["Chompa","Mâchoir’",30,60,0,7,0],
+["Chompa","Mâchoir’",25,50,0,7,0],
 ["Screaming Bell","Cloche Hurlante",60,100,1,2,0],
 ["Plague Furnace","Creuset de la Peste",60,100,1,2,0],
 ["Skeletal Steed","Coursier Squelette",30,60,0,7,0],
@@ -750,13 +751,13 @@ footer{padding-block:0 32px;color:var(--mut);font-size:15px}footer a{color:var(-
 ["Necrolith Bone Dragon","Dragon d’Os Nécrolithe",100,150,1,6,0],
 ["The Chariot of the Gods","Le Char des Dieux",60,120,1,7,0],
 ["Nightmare","Cauchemar",30,60,0,7,0],
-["Abyssal Terror","Terreur des Abîmes",50,50,0,6,1],
+["Abyssal Terror","Terreur des Abîmes",50,100,0,6,0],
 ["Coven Throne","Trône de Sabbat",50,100,0,6,0],
 ["Zombie Dragon","Dragon Zombie",100,150,1,6,0],
 ["Mortis Engine","Machine Mortis",50,100,0,6,0],
 ["Terrorgheist","Terreurgheist",100,150,1,6,0],
 ["Chaos Steed","Destrier du Chaos",30,60,0,7,0],
-["Daemonic Mount","Monture Démoniaque",50,75,0,8,1],
+["Daemonic Mount","Monture Démoniaque",50,75,0,8,0],
 ["Chaos Chariot","Char du Chaos",60,100,1,7,0],
 ["Gorebeast Chariot","Char Éventreur",60,100,1,6,0],
 ["Chosen Chaos Chariot","Char du Chaos Élu",60,100,1,7,0],
@@ -1288,7 +1289,9 @@ o.push(`<g class="u" data-u="${u.id}" transform="translate(${u.x} ${u.y}) rotate
 +(on?`<rect x="${l.L-.15}" y="${-l.H/2-.15}" width="${l.R-l.L+.3}" height="${l.H+.3}" fill="none" stroke="#8ff0cf" stroke-width="${2.5*k}"/>`:'')
 +`<path d="M0 ${-l.H/2-.75}l.5 .55h-1z" fill="${on?'#8ff0cf':'#1c0b14'}"/>`+l.P.filter(p=>p.c).map(p=>chr(p.c,p)).join('')+'</g>')}
 for(const m of S.mk){const on=sel&&sel[0]=='m'&&sel[1]==m.id;o.push(`<g class="u" data-m="${m.id}"><circle cx="${m.x}" cy="${m.y}" r="${m.di/2}" fill="#2b1a40" fill-opacity=".75" stroke="${on?'#8ff0cf':'#d0a8ff'}" stroke-width="${(on?3:2)*k}"/><path d="M${m.x-.4} ${m.y}h.8M${m.x} ${m.y-.4}v.8" stroke="#fff" stroke-width="${1.5*k}"/></g>`)}
+const gtl=[];for(const m of S.mk)if(sel&&sel[0]=='m'&&sel[1]==m.id&&!(m.v&&m.v.k=='m'))for(const h of gthit(m)){for(const[Q,f]of[[h.F,'#ff6b5e'],[h.P,'#ffd36b']])for(const q of Q)gtl.push(`<path d="M${q.map(p=>p.join(' ')).join('L')}Z" fill="${f}" fill-opacity=".8" stroke="#1c0b14" stroke-width=".05" pointer-events="none"/>`)}
 for(const c of S.c)if(!c.host){const[,b]=cbox(c);o.push(`<g transform="translate(${c.x} ${c.y}) rotate(${c.r})">${chr(c,{x:b[0],y:b[1],w:b[2],h:b[3]})}</g>`)}
+if(gtl.length){const m=cur();gtl.push(`<circle cx="${m.x}" cy="${m.y}" r="${m.di/2}" fill="none" stroke="#fff" stroke-width="${2.5*k}" pointer-events="none"/>`)}o.push(...gtl);for(const m of S.mk)if(m.v&&sel&&sel[0]=='m'&&sel[1]==m.id&&m.v.k=='f')o.push(`<path d="M${m.v.x} ${m.v.y}L${m.x} ${m.y}" stroke="#8ff0cf" stroke-width="${2.5*k}" stroke-dasharray="${6*k} ${4*k}" pointer-events="none"/><circle cx="${m.v.x}" cy="${m.v.y}" r="${5*k}" fill="#8ff0cf" pointer-events="none"/>`);
 // poignées du décor choisi : tourner et étirer
 if(sel&&sel[0]=='t'&&cur()&&!S.tl&&!rul){const t=cur(),[pr,ps,z]=grips(t,k),c0=rot(t,0,z<0?Math.min(...loc(t).map(p=>p[1])):Math.max(...loc(t).map(p=>p[1]))),gr=(p,g,ic)=>`<g data-g="${g}" class="u"><circle cx="${p[0]}" cy="${p[1]}" r="${22*k}" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${10*k}" fill="#8ff0cf" stroke="#25101b" stroke-width="${2*k}"/><path transform="translate(${p[0]} ${p[1]}) rotate(${t.r}) scale(${k})" d="${ic}" fill="none" stroke="#25101b" stroke-width="1.8"/></g>`;
 o.push(`<path d="M${c0[0]} ${c0[1]}L${pr[0]} ${pr[1]}" stroke="#8ff0cf" stroke-width="${1.6*k}" pointer-events="none"/>`+gr(pr,'r','M-4 2A4.5 4.5 0 1 1 3 3.4M3 3.4L4.8 .4M3 3.4L-.2 2.6')+gr(ps,'s','M-4 -4L4 4M4 0V4H0M-4 0V-4H0'))}
@@ -1309,11 +1312,12 @@ o.push(`<path d="${d}" stroke="#25101b" stroke-width="${(rs1?7:4)*k}" fill="none
 if(DZ){for(const e of[0,1]){const P=zone(e),y=e?Math.min(...P.map(p=>p[1])):Math.max(...P.map(p=>p[1])),X=P.filter(p=>p[1]==y).map(p=>p[0]);o.push(tx((Math.min(...X)+Math.max(...X))/2,e?y+fs*1.3:y-fs*.6,e?'Zone ennemie':'Votre zone',e?'#ffc2b6':'#fff1cf'))}
 if(['gl','hi','cq','en','pe','bp','bm'].includes(S.dz)){const a=zone(1)[0][1],b=zone(0)[0][1],x=TW-2;if(b-a>1)o.push(`<path d="M${x} ${a}V${b}M${x-.6} ${a}h1.2M${x-.6} ${b}h1.2" stroke="#fff" stroke-width="${1.6*k}"/>`+tx(x-fs*1.1,TH/2+fs*.3,fr1(b-a)+'″'))}
 for(const e of[0,1]){const{v,up,l:[x,y,X,Y]}=deep(e),co=e?'#ffc2b6':'#fff1cf',n=.6,d=x==X?`M${x} ${y}V${Y}M${x-n} ${y}h${2*n}M${x-n} ${Y}h${2*n}`:`M${x} ${y}H${X}M${x} ${y-n}v${2*n}M${X} ${y-n}v${2*n}`,s=(up?'max ':'')+fr1(v)+'″';if(v>.5)o.push(`<path d="${d}" stroke="#25101b" stroke-width="${3.6*k}" fill="none" pointer-events="none"/><path d="${d}" stroke="${co}" stroke-width="${1.6*k}" fill="none" pointer-events="none"/>`+tx(x==X?x+(x>TW/2?-1:1)*fs*(up?3:1.1):(x+X)/2,x==X?(y+Y)/2+fs*.3:y+fs*1.2,s,co))}}
-if(rpiv()&&!rul){const u=rpiv(),[p,,c]=rgrip(u,k);o.push(`<path d="M${c[0]} ${c[1]}L${p[0]} ${p[1]}" stroke="#8ff0cf" stroke-width="${1.6*k}" pointer-events="none"/><g data-g="r" class="u gu"><circle cx="${p[0]}" cy="${p[1]}" r="${20*k}" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${11*k}" fill="#8ff0cf" stroke="#25101b" stroke-width="${2*k}"/><path transform="translate(${p[0]} ${p[1]}) rotate(${u.r}) scale(${k})" d="M-4 2A4.5 4.5 0 1 1 3 3.4M3 3.4L4.8 .4M3 3.4L-.2 2.6" fill="none" stroke="#25101b" stroke-width="1.8"/></g>`+(dr?.k=='gr'&&dr.mv?tx(p[0],p[1]-18*k,Math.round(u.r)+'°'):''))}
-if(sel&&sel[0]=='u'&&cur()&&!rul){const u=cur();for(const[g,p,a]of ugrips(u,k))o.push(`<g data-g="${g}" class="u gu"><circle cx="${p[0]}" cy="${p[1]}" r="${20*k}" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${11*k}" fill="#8ff0cf" stroke="#25101b" stroke-width="${2*k}"/><path transform="translate(${p[0]} ${p[1]}) rotate(${u.r+a}) scale(${k})" d="M-6.5 0H6.5M-3.5 -3L-6.5 0L-3.5 3M3.5 -3L6.5 0L3.5 3" fill="none" stroke="#25101b" stroke-width="1.8"/></g>`);
+if(rpiv()&&!rul&&!CGP){const u=rpiv(),[p,,c]=rgrip(u,k);o.push(`<path d="M${c[0]} ${c[1]}L${p[0]} ${p[1]}" stroke="#8ff0cf" stroke-width="${1.6*k}" pointer-events="none"/><g data-g="r" class="u gu"><circle cx="${p[0]}" cy="${p[1]}" r="${20*k}" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${11*k}" fill="#8ff0cf" stroke="#25101b" stroke-width="${2*k}"/><path transform="translate(${p[0]} ${p[1]}) rotate(${u.r}) scale(${k})" d="M-4 2A4.5 4.5 0 1 1 3 3.4M3 3.4L4.8 .4M3 3.4L-.2 2.6" fill="none" stroke="#25101b" stroke-width="1.8"/></g>`+(dr?.k=='gr'&&dr.mv?tx(p[0],p[1]-18*k,Math.round(u.r)+'°'):''))}
+if(sel&&sel[0]=='u'&&cur()&&!rul&&!CGP){const u=cur();for(const[g,p,a]of ugrips(u,k))o.push(`<g data-g="${g}" class="u gu"><circle cx="${p[0]}" cy="${p[1]}" r="${20*k}" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${11*k}" fill="#8ff0cf" stroke="#25101b" stroke-width="${2*k}"/><path transform="translate(${p[0]} ${p[1]}) rotate(${u.r+a}) scale(${k})" d="M-6.5 0H6.5M-3.5 -3L-6.5 0L-3.5 3M3.5 -3L6.5 0L3.5 3" fill="none" stroke="#25101b" stroke-width="1.8"/></g>`);
 if(dr&&dr.k=='gu'){const l=lay(u),z=l.tot%l.w,Y=upol(u).flat().map(p=>p[1]),a=Math.min(...Y)-(z?56:42)*k,y=a>view.y+fs*1.2?a:Math.max(...Y)+58*k,X=Math.max(view.x+85*k,Math.min(view.x+view.w-85*k,u.x));o.push(tx(X,y,`${dr.g=='uS'?`Écart ${GPN[u.gp||1]}`:`${l.w} de front × ${l.rk} rang${l.rk>1?'s':''}`}${skir(u)?` (${fr1(l.W)} × ${fr1(l.H)}″)`:''}`,'#8ff0cf')+(z?tx(X,y+fs*1.15,`${z} au dernier rang`,'#8ff0cf'):''))}}
 if(dr&&dr.k=='mv'&&dr.mv&&dr.from){const c=cur(),z=aim(c,dr.from[0]);if(z){const{u,t}=z,q=poly(u,[t.x,t.y,t.w,t.h]),Y=upol(u).flat().map(p=>p[1]);o.push(`<path d="M${q.map(p=>p.join(' ')).join('L')}Z" fill="#8ff0cf" fill-opacity=".45" stroke="#8ff0cf" stroke-width="${2.5*k}" pointer-events="none"/>`+tx(Math.max(view.x+90*k,Math.min(view.x+view.w-90*k,u.x)),Math.min(...Y)-26*k>view.y+fs*1.2?Math.min(...Y)-26*k:Math.max(...Y)+40*k,t.c&&t.c!=c?'Échanger avec '+cy(t.c)[0]:t==z.me?'Garder sa place':t.r?'⚠ Dernier rang':'Placer ici','#8ff0cf'))}}
 for(const d of S.u){const r=rgof(d);if(!r)continue;const ok=in3(d,r),c=ok?'#8ff0a4':'#ff7a6b',[a,b]=nearp(fp(d),fp(r)),x=(a[0]+b[0])/2,y=(a[1]+b[1])/2,on=sel&&sel[0]=='u'&&(sel[1]==d.id||sel[1]==r.id),D=ok?'':`stroke-dasharray="${8*k} ${6*k}"`;o.push(`<path data-lk="${d.id}" d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="#25101b" stroke-width="${7*k}" pointer-events="none"/><path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${c}" stroke-width="${3.5*k}" ${D} pointer-events="none"/>`);if(on||!ok)o.push(tx(x,y-7*k,fr1(rgd(d,r))+'″'+(ok?'':' : trop loin'),c))}
+{const u=sel&&(sel[0]=='u'||sel[0]=='c')&&cur(),q=u&&!u.host&&!cgno(u)&&cgt(u);if(q){const r=cgc(u,q),[a,b]=r.ln,c=r.no||!r.arc?'#ff7a6b':'#ffe08a';o.push(`<g id="cgl" pointer-events="none"><path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="#25101b" stroke-width="${7*k}"/><path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${c}" stroke-width="${3.5*k}"/></g>`+tx((a[0]+b[0])/2,(a[1]+b[1])/2-7*k,`${fr1(r.D)}″ · ${pc0(r.p)} %`,c))}}
 {const u=sel&&sel[0]=='u'&&cur();if(u)for(const{u:d}of grpof(u)){const l=lay(d);o.push(`<path data-gp="${d.id}" d="M${poly(d,[l.L-.15,-l.H/2-.15,l.R-l.L+.3,l.H+.3]).map(p=>p.join(' ')).join('L')}Z" fill="none" stroke="#8ff0cf" stroke-width="${2*k}" stroke-dasharray="${7*k} ${5*k}" pointer-events="none"/>`)}}
 for(const u of S.u){const t=u.dt?'D':dets(u).length?'R':'';if(!t)continue;const l=lay(u),p=rot(u,l.R,l.H/2),c=t=='D'&&!in3(u,rgof(u))?'#ff7a6b':'#8fd0ff';o.push(`<g pointer-events="none" data-rb="${t}"><circle cx="${p[0]}" cy="${p[1]}" r="${8*k}" fill="${c}" stroke="#25101b" stroke-width="${1.5*k}"/><text x="${p[0]}" y="${p[1]+4*k}" font-size="${11*k}" font-weight="700" text-anchor="middle" fill="#25101b">${t}</text></g>`)}
 for(const c of S.c){const z=inr(c);if(!z)continue;const p=rot(z.u,z.p.x+z.p.w/2,z.p.y+z.p.h/2);o.push(`<g data-rk="${c.id}" pointer-events="none"><circle cx="${p[0]}" cy="${p[1]}" r="${9*k}" fill="${z.full||z.u.eg?'#ffd36b':'#ff7a6b'}" stroke="#25101b" stroke-width="${2*k}"/><text x="${p[0]}" y="${p[1]+5*k}" font-size="${14*k}" font-weight="700" text-anchor="middle" fill="#25101b">!</text></g>`)}
@@ -1331,7 +1335,7 @@ function fobox(o,l){if(o.n<2)return'';const A=foa(o),f=fof(o),m=colm(o,l),x=k=>A
 return`<div class="row"><label class="f">Formation<select id="i-fo">${opt(L,m?'M':f)}</select></label>${f=='S'?`<label class="f">Disposition<select id="i-sh">${opt([['g','Groupe irrégulier'],['q','Rangs en quinconce'],['l','Lignes droites'],['p','Personnalisée (à la main)']],o.sh||'g')}</select></label><label class="f">Écart maximum<select id="i-gp">${opt([[.25,'¼″'],[.5,'½″'],[.75,'¾″'],[1,'1″ (limite de la règle)']],o.gp||1)}</select></label>`:''}</div><p class="mut">${m?`Plus de rangs que de figurines de front : Mouvement triplé en marche, mais ni charge ni bonus de rang.`:f=='S'?(o.eg?'Au combat, les tirailleurs se resserrent socle contre socle. ':'Figurines séparées, chacune à 1″ au plus d\'une autre. Elles voient et chargent dans toutes les directions. '+(l.tot>1?cus(o)?`Sur la carte, les flèches rangent à nouveau l'unité avec le front choisi. `:`Sur la carte, les flèches des côtés règlent le front et les rangs, celle du coin règle l'écart. `:''))+'Pas de bonus de rang. Seul un personnage du même type de troupe peut les rejoindre.':f=='O'?'Socles au contact. Un terrain difficile ou dangereux ne la désorganise pas.':'Socles au contact, tous tournés vers l\'avant.'}${A?'':' Formations permises à vérifier dans votre livre d\'armée.'}</p>`}
 let skp=null;const egc=o=>ck('i-eg','Au combat (après une charge) : contact avec l\'ennemi permis',o.eg)+(scr(o)?ck('i-sc','Éclaireurs, au déploiement : à plus de 12″ de l\'ennemi',o.sc!==0)+`<p class="mut">${o.sc!==0?'Se place après toutes les autres unités, où vous voulez sur la table, à plus de 12″ de toute figurine ennemie. Pas de charge à son premier tour, ni de mouvement Avant-garde. Décochez une fois la partie commencée, ou si vous la déployez normalement dans votre zone.':'Limite levée : l\'unité se déplace normalement.'}</p>`:'');
 function insp(){const o=cur();if(!o){$('iname').textContent='Sélection';$('insp').innerHTML='<p>Touchez une unité ou un personnage sur la table.</p>';return}
-if(sel[0]=='m'){$('iname').textContent='Gabarit';$('insp').innerHTML=`<div class="row">${num('m-d','Diamètre (″)',o.di,1,12)}<label class="f">Camp<select id="m-e">${opt([[0,'Mon armée'],[1,'Armée ennemie']],o.e)}</select></label></div>${fxlist(o)}<div class="row"><button data-a="dup">Dupliquer</button><button data-a="del">Retirer le gabarit</button></div>`;return}
+if(sel[0]=='m'){$('iname').textContent='Gabarit';$('insp').innerHTML=`<div class="row">${num('m-d','Diamètre (″)',o.di,1,12)}<label class="f">Camp<select id="m-e">${opt([[0,'Mon armée'],[1,'Armée ennemie']],o.e)}</select></label></div>${gtbox(o)}${fxlist(o)}<div class="row"><button data-a="dup">Dupliquer</button><button data-a="del">Retirer le gabarit</button></div>`;return}
 if(sel[0]=='t'){const K=DK[o.k],w=wide(o);$('iname').textContent=o.nm||K[0];const ln=LN(o),ri=RV(o),F=fm(o);$('insp').innerHTML=`<div class="row"><label class="f">Forme<select id="t-f">${opt(fms(o.k).map(f=>[f,FM[f]]),F)}</select></label>${F=='c'?num('t-a','Coude (°)',o.a||60,10,90):''}${num('i-r','Orientation (°)',o.r,0,359)}</div>
 <div class="row">${num('t-w',ln?'Longueur (″)':'Largeur (″)',o.w,1,12)}${num('t-h',ln?'Épaisseur (″)':'Profondeur (″)',o.h,ln?.5:1,ri?8:12)}${ln?'':num('t-s','Surface (″ carrés)',Math.round(area(o)),1,113)}</div>
 ${o.gt&&GN[o.gt]?`<p>${GN[o.gt]}</p>`:''}${ri&&F=='d'&&o.w>=4?`<label class="f">Passage de 3″ au milieu<select id="t-b">${opt([['','Aucun'],...brs(o.k).map(k=>[k,BR[k]])],o.br||'')}</select></label>`:''}${o.k=='en'?`<label class="f">Côtés bordés<select id="t-c">${opt([[2,'2 côtés'],[3,'3 côtés'],[4,'4 côtés']],o.b||2)}</select></label>`:''}<p class="mut">Sur la carte, la poignée ronde fléchée fait tourner le décor et celle du coin l'étire.</p><label class="f">Photo<select id="t-p">${opt([['','Aucune'],...Object.entries(PH).map(([k,v])=>['s:'+k,v[0]]),...own.filter(d=>d.p).map(d=>[d.p,esc(d.n)])],o.p||'')}</select></label><label class="f">Effet<select id="t-e">${opt(Object.entries(EF).map(([k,v])=>[k,v[0]]),o.e)}</select></label><p style="margin-top:8px">${EF[o.e][1]}</p>${K[6]?`<p>${K[6]}</p>`:''}<p class="mut">${K[7]?'Décor spécial, placé à moins de 12″ du centre. ':''}${K[7]==2?"Contrôlé par l'unité la plus proche à 6″ au plus (cercle), de puissance 5 ou plus et qui ne fuit pas. ":''}${ri?`Section ${o.h<=4?'étroite (4″ de large au plus)':'large (4 à 8″)'} : 12″ de long au plus, un seul coude de 90° au plus. Chaque section compte pour un décor. Un bout part toujours d'un bord de table : la section s'y accroche quand vous la lâchez. L'autre rejoint un autre bord, un décor ou une autre section, sinon il finit en pointe. « Poser » prolonge une section du même type qui finit en pointe.${'di'.includes(o.e)?` Dangereuse ou infranchissable, elle fait ${Math.max(TW,TH)/2}″ au plus en tout.`:''}`:`${fr(w)}″ au plus large, pour 12″ permis et ${tmin(o)}″ au moins : compte pour ${pts(o)} décor${pts(o)>1?'s':''}.`}${o.k=='ba'?' Un bâtiment peut être occupé à partir de 4″, si vous en convenez.':''}${ri?'':' Les règles ne fixent pas la forme :'} ${ri?'Convenez':'convenez'} avec votre adversaire de ce que représente chaque décor.</p>`+btn;return}
@@ -1358,7 +1362,40 @@ if(whb(c)){const z=c.mb[1]+'x'+c.mb[2],l=[['25x50','25 × 50 mm (minimum)'],['30
 if(c.t=='wl'&&c.bsb&&hqo(c,'ban'))h+=ck('c-ban','Banner of the Barrows',c.ban);if(cy(c)[9]&&!c.d&&hqo(c,'st'))h+=ck('c-st','Bâton du Crâne (+3″ et +1 pour dissiper)',c.st);
 h+=`<label class="f">Unité rejointe<select id="c-host" ${alone(c)?'disabled':''}>${opt([['','Aucune'],...S.u.filter(u=>mayjoin(c,u)).map(u=>[u.id,lbl(u)+(mt(c)[1]==ty(u)[1]&&mt(c)[2]==ty(u)[2]?'':' (sur le flanc)')])],c.host||'')}</select></label>${(L=>L.length?`<details class="rjo"><summary style="padding:12px 0">Retirées de la liste : ${L.length}</summary><ul>${L.map(u=>`<li>${lbl(u)} : ${nojoin(c,u)}</li>`).join('')}</ul></details>`:'')(alone(c)||slr(c).length?[]:S.u.filter(u=>foe(u)==foe(c)&&nojoin(c,u)))}<p class="mut" style="margin-top:8px">${c.mb&&c.mb[0]!='Sans monture'?c.mb[0]+'. ':''}Socle de ${mt(c)[1]} × ${mt(c)[2]} mm. Portée de commandement : ${cmd(c)}″ (${c.gen||c.bsb?(c.gen?'général':'grande bannière')+(lt(c)?' sur Grande Cible':''):`son Commandement ; ${lt(c)?18:12}″ s'il est général ou grande bannière`}).${alone(c)?' Sa monture ou son type de troupe (Lumbering) lui interdit de rejoindre une unité.':''}</p>${lnr(c)?`<p class="up">Solitaire (Loner), ${esc(lnr(c))}. Il ne rejoint qu'une unité Solitaire et ne peut pas être général.</p>`:''}${slr(c).length?`<p class="up">Ne rejoint aucune unité${nogen(c)?' et ne peut pas être général':''}, à cause de : ${slr(c).map(k=>esc(IK.get(k)[1])).join(', ')}.</p>`:''}`}
 const wz=o.n?S.c.find(c=>c.id==S.ac&&c.host==o.id):o;if(o.n)h+=eqp(o,"Armes et objets de l'unité");if(o.n&&wz)h+=`<h3>${cy(wz)[0]}</h3>`+cst(wz)+eqp(wz,`Armes et objets : ${cy(wz)[0]}`);if(wz&&wz.lv>0)h+=mged(wz,'i',o.n?`Sorts : ${cy(wz)[0]}`:'Sorts connus');
-$('insp').innerHTML=h+fxlist(o)+btn}
+$('insp').innerHTML=h+(o.host?'':cgbox(o))+fxlist(o)+btn}
+// ---- Gabarits : touches selon la règle p. 95 : socle entièrement couvert, ou en partie sous le trou central : touché ; couvert en partie : touché sur 4+ ----
+const GTR=.25,gtc=()=>onb().map(o=>({o,B:o.n?lay(o).P.map(p=>poly(o,[p.x,p.y,p.w,p.h])):cpol(o),R:o.n?Math.hypot(lay(o).R-lay(o).L,lay(o).H):Math.hypot(mt(o)[1],mt(o)[2])/MM}));
+function gthit(m,x=m.x,y=m.y,C=gtc()){const r=m.di/2,c=[x,y],L=[];for(const{o,B,R}of C){if(Math.hypot(o.x-x,o.y-y)>r+R)continue;const F=[],P=[];let h=0;for(const q of B){const d=ins(c,q)?0:Math.min(...q.map((p,i)=>seg(c,p,q[(i+1)%q.length])));if(d>=r-1e-6)continue;if(d<GTR)h++;(d<GTR||q.every(p=>Math.hypot(p[0]-x,p[1]-y)<=r+1e-6)?F:P).push(q)}if(F.length+P.length)L.push({o,F,P,h,e:F.length+P.length/2})}return L}
+// déviation : dé de dispersion (2 faces « Touché ! », 4 flèches), distance au dé d'artillerie (2 à 10, ou incident), 1D6 ou 2D6
+const GTD={a:['Artillerie',[[2,1],[4,1],[6,1],[8,1],[10,1]],6],d:['1D6',[1,2,3,4,5,6].map(v=>[v,1]),6],'2':['2D6',[2,3,4,5,6,7,8,9,10,11,12].map(v=>[v,6-Math.abs(7-v)]),36]};
+// moyenne de touches par unité, déviation comprise, depuis le point visé
+function gtavg(m){const C=gtc(),[,V,T]=GTD[m.dv||'a'],x=m.v?m.v.x:m.x,y=m.v?m.v.y:m.y,A=new Map,ad=(X,Y,w)=>{for(const h of gthit(m,X,Y,C))A.set(h.o,(A.get(h.o)||0)+h.e*w)},ok=V.reduce((a,v)=>a+v[1],0)/T;ad(x,y,ok/3);for(const[v,n]of V)for(let k=0;k<24;k++){const t=k*Math.PI/12;ad(Math.max(0,Math.min(TW,x+v*Math.cos(t))),Math.max(0,Math.min(TH,y+v*Math.sin(t))),n/T*2/3/24)}return A}
+function gtroll(m){const D=()=>1+Math.floor(Math.random()*6),k=m.dv||'a',a=m.v||{x:m.x,y:m.y},v=k=='a'?[2,4,6,8,10,0][D()-1]:k=='d'?D():D()+D();m.x=a.x;m.y=a.y;m.v={x:a.x,y:a.y,k:!v?'m':D()<3?'h':'f',d:v};if(m.v.k=='f'){const t=Math.random()*2*Math.PI;m.x+=v*Math.cos(t);m.y+=v*Math.sin(t);clamp(m)}}
+const gtsay=v=>v.k=='m'?"Incident de tir ! Consultez la table d'incident de votre machine : aucune touche à compter.":v.k=='h'?'« Touché ! » : le gabarit ne dévie pas.':`Le gabarit dévie de ${v.d}″.`;
+function gtaim(m,o){let p=[o.x,o.y];if(o.n&&skir(o)&&!o.eg){const C=lay(o).P.map(p=>rot(o,p.x+p.w/2,p.y+p.h/2)),x=C.reduce((a,c)=>a+c[0],0)/C.length,y=C.reduce((a,c)=>a+c[1],0)/C.length;p=C.sort((a,b)=>Math.hypot(a[0]-x,a[1]-y)-Math.hypot(b[0]-x,b[1]-y))[0]}m.x=p[0];m.y=p[1];delete m.v;const H=view.w*TH/TW,z=m.di/2;if(m.x-z<view.x||m.x+z>view.x+view.w||m.y-z<view.y||m.y+z>view.y+H)place(m.x,m.y)}
+const gtnew=()=>act(()=>{const c=cur(),h=c&&sel[0]!='t'&&sel[0]!='m'&&foe(c)?c.host?gu(c.host):c:null,m={id:nid++,x:view.x+view.w/2,y:view.y+view.w*TH/TW/2,di:3,r:0,e:0,ef:[]};if(h)gtaim(m,h);clamp(m);S.mk.push(m);sel=['m',m.id]});
+function gtbox(m){const L=gthit(m),A=gtavg(m),n=k=>L.reduce((a,h)=>a+h[k].length,0),mis=m.v&&m.v.k=='m',nam=o=>dql(o)+(foe(o)&&!/^Ennemi/.test(dql(o))?' (ennemi)':''),av=[...A].filter(x=>x[1]>=.05).sort((a,b)=>b[1]-a[1]);
+return`<div class="row" role="group" aria-label="Taille du gabarit">${[3,5].map(d=>`<button data-gd="${d}" class="${m.di==d?'on':''}">${d}″</button>`).join('')}<label class="f">Centrer sur<select id="g-c">${opt([['','Choisir une unité…'],...onb().map(o=>[o.id,nam(o)])],'')}</select></label></div>
+<h3>Figurines touchées</h3>${mis?'':L.length?`<table id="g-t"><tr><th>Unité</th><th>Sûres</th><th>Sur 4+</th><th>Moyenne</th></tr>${L.map(h=>`<tr><th scope="row" style="text-align:left">${nam(h.o)}</th><td>${h.F.length}</td><td>${h.P.length}</td><td><b>${fr1(h.e)}</b></td></tr>`).join('')}</table><p class="mut">Lancez ${n('P')} dé${n('P')>1?'s':''} pour les socles couverts en partie. ${L.some(h=>h.h)?'Une seule figurine sous le trou central subit la Force entre parenthèses.':''}</p>`:'<p>Aucune figurine sous le gabarit.</p>'}
+<h3>Déviation</h3><div class="row"><label class="f">Distance<select id="g-d">${opt(Object.entries(GTD).map(([k,v])=>[k,v[0]]).sort((a,b)=>(b[0]=='a')-(a[0]=='a')),m.dv||'a')}</select></label><button data-gr="1">Lancer la déviation</button>${m.v?'<button data-gr="0">Remettre au point visé</button>':''}</div>${m.v?`<p id="g-v" class="up" aria-live="polite">${gtsay(m.v)}</p>`:''}
+<p>Avant de tirer, déviation comprise :</p>${av.length?`<ul id="g-a">${av.map(([o,v])=>`<li>${nam(o)} : <b>${fr1(v)}</b></li>`).join('')}</ul>`:'<p class="mut">Moins d\'une touche sur dix tirs.</p>'}<p class="mut">Nombre moyen de touches, avant les jets pour blesser. Sur la carte : rouge, touche sûre ; jaune, touche sur 4+.</p>`}
+// ---- Chances de charge : Mouvement + le plus haut de 2D6 ; Rapide : +1D6 ; terrain traversé : −1 en Mouvement et le plus bas des deux dés ----
+const CG=new Map;let CGP=0;// réglages par unité, gardés le temps de la visite ; CGP : la cible se choisit sur la carte
+const cgo=o=>CG.get(o.id)||{},cgs=(o,v)=>CG.set(o.id,{...cgo(o),...v}),cgp=o=>o.n?upol(o):cpol(o),cgeth=o=>o.n?/^(sh|hx)$/.test(o.t)||!!RP(urc(o)[0]).ET:eth(o)||!!RP(urc(o)[0]).ET;
+function cgm(o){const f=c=>{const v=cy(c),n=c.mb?c.mb[0]:{cauch:'Cauchemar',sque:'Coursier Squelette',mortis:'Machine Mortis'}[c.m],m=n&&n!='Sans monture'?mtp(c,n):null,s=mods(c,[m&&m[0]||v[1],...v.slice(2,9)].map(x=>isNaN(x)?x:+x))[0];return[s[0],s[8]||0]};if(!o.n)return f(o);const s=stat(o)[1],L=[[s[0],s.length>7?s[7]:0],...S.c.filter(c=>c.host==o.id).map(f)];return[Math.min(...L.map(x=>+x[0]||0)),Math.min(...L.map(x=>+x[1]||0))]}
+const cgsw=o=>!!(RP(urc(o)[0]).SS||!o.n&&mrc(o)&&RP(mrc(o)[2]).SS);
+function cgodds(M,D,sw,tr){let n=0,N=0;for(let a=1;a<7;a++)for(let b=1;b<7;b++)for(let c=sw?1:0;c<(sw?7:1);c++){N++;if(M+(tr?Math.min(a,b):Math.max(a,b))+c>=D-1e-6)n++}return n/N}
+// cible dans l'arc frontal de 90° : lignes à 45° depuis les coins avant ; les tirailleurs chargent dans toutes les directions
+function cgarc(o,q){if(o.n&&skir(o))return 1;const l=o.n?lay(o):null,w=l?l.W/2:mt(o)[1]/MM/2,h=l?l.H/2:mt(o)[2]/MM/2;return cgp(q).some(P=>P.some((p,i)=>{const z=P[(i+1)%P.length];for(let k=0;k<8;k++){const[x,y]=unrot(o,[p[0]+(z[0]-p[0])*k/8,p[1]+(z[1]-p[1])*k/8]);if(-y-h>0&&-y-h>=Math.abs(x)-w-1e-6)return 1}}))}
+function cgc(o,q){const c=cgo(o),P=cgp(o),Q=cgp(q),D=gap(P,Q),ln=nearp(P,Q),sg2=t=>bod(t).some(b=>pd(ln,b)<.02),[M,V]=cgm(o),sw=c.sw??cgsw(o),e=cgeth(o),T=e?[]:S.tr.filter(t=>(t.e=='g'||t.e=='d')&&sg2(t)),tr=c.tr===undefined||c.tr===''?T.length>0:!!+c.tr,inT=!e&&hits(o).some(h=>h.t.e=='g'||h.t.e=='d'),
+f=(m,fly)=>{const mv=tr&&!fly&&!inT?Math.max(1,m-1):m,t2=tr&&!fly,mx=m+6+(sw?3:0),no=D>mx+1e-6;return{m:mv,fly,tr:t2,mx,no,p:no?0:cgodds(mv,D,sw,t2)}},g=f(M,0),v=V?f(V,1):null,b=v&&(v.p>g.p||v.p==g.p&&v.mx>g.mx)?v:g;return{...b,D,ln,sw,T,arc:cgarc(o,q),bl:b.fly?[]:[...S.tr.filter(t=>t.e=='i'&&sg2(t)).map(t=>esc(t.nm||DK[t.k][0])),...onb().filter(z=>z!=o&&z!=q&&gap(fp(z),[ln])<.02).map(dql)]}}
+const pc0=p=>p>0&&p<.01?'< 1':p<1&&p>.99?'> 99':String(Math.round(p*100)),cgt=o=>{const t=cgo(o).t;return t&&onb().find(q=>q.id==t&&foe(q)!=foe(o))||null},cgno=o=>o.eg?'Déjà au combat : elle ne peut pas charger.':o.n&&colm(o,lay(o))?'En colonne de marche : elle ne peut pas faire de mouvement de charge.':'';
+function cgbox(o){const F=onb().filter(q=>foe(q)!=foe(o));if(!F.length)return'';const no=cgno(o),h='<h3>Chances de charge</h3>';if(no)return h+`<p class="mut">${no}</p>`;const q=cgt(o),L=F.map(z=>[z,cgc(o,z)]).sort((a,b)=>a[1].D-b[1].D),c=cgo(o);
+let t='';if(q){const r=cgc(o,q),k=Math.max(1,Math.ceil(r.D-r.m-1e-6));t=`<p id="g-p"><b style="font-size:28px">${pc0(r.p)} %</b> <span>${r.no?'Trop loin : la charge ne peut pas être déclarée.':'de chances de réussir la charge'}</span></p><p>Distance : ${fr1(r.D)}″. ${r.fly?'Vol':'Mouvement'} : ${r.m}. Portée de charge maximale : ${r.mx}″.${r.no?'':` Résultat à obtenir : ${k} ou plus.`}</p><p class="mut">${r.sw?r.tr?'Jet : le plus bas de 2D6, plus 1D6.':'Jet : le plus haut de 2D6, plus 1D6.':r.tr?'Jet : le plus bas de 2D6.':'Jet : le plus haut de 2D6.'}${r.tr?' Terrain traversé : −1 en Mouvement.':''}</p>${r.arc?'':'<p class="dn">La cible est hors de l\'arc frontal : tournez l\'unité avant de charger.</p>'}${r.bl.length?`<p class="dn">Sur le chemin : ${r.bl.join(', ')}. Vérifiez que la charge reste possible.</p>`:''}`}
+return h+`<div class="row"><label class="f">Cible<select id="g-t0">${opt([['','Choisir une cible…'],...L.map(([z,r])=>[z.id,`${dql(z)} : ${fr1(r.D)}″, ${pc0(r.p)} %`])],q?q.id:'')}</select></label><button data-gp="1" class="${CGP?'on':''}" aria-pressed="${!!CGP}">${CGP?"Touchez l'ennemi visé":'Désigner sur la carte'}</button></div>${t}${q?`<label class="ck"><input type="checkbox" id="g-sw" ${(c.sw??cgsw(o))?'checked':''}><span>Rapide (toutes les figurines)</span></label><label class="f">Terrain difficile ou obstacle bas sur le chemin<select id="g-tr">${opt([['','Selon la carte'],['0','Non'],['1','Oui']],c.tr??'')}</select></label><p class="mut">Distance la plus courte, de socle à socle. La ligne de vue et la fuite de la cible ne sont pas comptées.</p>`:''}`}
+$('insp').addEventListener('change',e=>{const i=e.target.id,o=cur(),v=e.target.value;if(!o||!/^g-/.test(i))return;e.stopImmediatePropagation();if(i=='g-c'){const u=onb().find(u=>u.id==v);if(u)act(()=>gtaim(o,u));return}if(i=='g-d')return act(()=>{o.dv=v});if(i=='g-t0')cgs(o,{t:+v||0});if(i=='g-sw')cgs(o,{sw:e.target.checked});if(i=='g-tr')cgs(o,{tr:v});draw();$(i)?.focus({preventScroll:true})},true);
+$('insp').addEventListener('click',e=>{const b=e.target.closest('button'),o=cur();if(!b||!o)return;if(b.dataset.gd)act(()=>{o.di=+b.dataset.gd});else if(b.dataset.gr)act(()=>{if(+b.dataset.gr)gtroll(o);else if(o.v){o.x=o.v.x;o.y=o.v.y;delete o.v}});else if(b.dataset.gp){CGP=CGP?0:1;if(CGP&&rul)rmode(false);draw();if(CGP)$('bw').scrollIntoView({block:'nearest'})}});
+$('gab').onclick=()=>gtnew();
 // ---- Familles de zones : S.hd = familles et camps masqués (e0 le mien, e1 l'ennemi), sans toucher aux cases cochées ----
 const ZF={co:['Commandement','#ffd36b'],au:['Auras','#7fe0ff'],ma:['Sorts','#c9a6ff'],di:['Dissipation','#8cc8ff'],ti:['Tirs','#ffa468'],ot:['Autres distances','#e2e2e2'],re:['Détachements (3″)','#8fd0ff'],dz:['Zones de déploiement','#e9dcb8']},ZA={gen:'co',bsb:'co',mor:'au',cha:'au',clo:'au',neh:'ma',s12:'ma',s15:'ma',s18:'ma',dis:'di',cri:'ot'};
 const zff=f=>f.kind=='shoot'?'ti':f.cat=='spell'?'ma':f.kind=='aura'?'au':'ot',zfk=k=>k=='rgt'?'re':ZA[k]||(FK.has(k)?zff(FK.get(k)):'ot'),hidz=(f,e)=>!!(S.hd&&(S.hd[f]||S.hd['e'+(e?1:0)])),unz=(f,e)=>{if(S.hd){delete S.hd[f];delete S.hd['e'+(e?1:0)]}};
@@ -1387,11 +1424,11 @@ const usm=u=>u.d?[1,1,3,3,2,2,3,1,3,5][u.d[3]]||ty(u)[7]:VB[u.t]?VB[u.t][5]:{e3:
 const kbd=u=>{const v=VB[u.t],p=u.p;const R=RP(urc(u)[0]);return{sv:p?p[6]:u.t=='gg'&&u.gw?5:v?v[0]:7,rg:p?p[7]:v?v[1]:7,rk:v||R.RG?1:0,ap:v?v[2]:0,fo:0,co:v?v[4]:R.CO?1:u.d?+[0,1,5,8,9,10,11].includes(u.d[3]):+(u.t!='e5'),un:v||R.NU||R.UN?1:0,...u.kb}};
 // effets rédigés des objets, en codes courts ; « u » : pour toute l'unité, sinon pour le porteur seul ; lettre finale : c charge, f premier round, d défi, k flanc ou dos, q dos, n contre morts-vivants
 const XI={"Meteor Hammer":"WX:3","Skirmisher's Blade":"JWk:9","The Flaming Sword":"NR","Helmcutter":"N6","Sword of Striking":"TH:1","The Axes of Khorgor":"JW:1","The Brass Cleaver":"N9","Runefang":"WX:2","Sword of Justice":"JW:9","Pearl Daggers":"JH:9","Blade of Silvered Steel":"NAn NRn","Sword of Heroes":"WX:5","Spear of Twilight":"WX:3","Blades of Loec":"JW:9","Daith's Reaper":"RS","Foe Bane":"WX:4","The Graven Sceptre":"WX:4","Blade of Revered Tzunki":"NA NW","Executioner's Axe":"WX:2","Sword of Ruin":"NA NW NR","The Fellblade":"NA NW NR","Dreadlance":"JH:9","Da Akrit Axe":"JH:9","Backstabber's Blade":"JWk:9 JHq:9","The Wrath of Xen Yang":"NR","Chayal":"JH:1","Chieftain's Blade":"THd:1","The Conqueror's Blade":"K5d","Æther Blade":"NA",
-"Bedazzling Helm":"DH:1","Armour of Dark Faith":"JA:9","The Armour of Fate":"JA:9","Enchanted Shield":"WN:6","Dawnstone":"JA:1","Icon of Fortitude":"IW","Ironhide Talisman":"QS","Iron-rimmed Shield":"XA:1","Gromril Great Helm":"JA:1","Anointed Armour":"IK IW","Dragonhide Cloak":"IK IW","Mantle of the Damsel Elena":"IO","Sirienne's Locket":"IW","Armour of Fortune":"IK","Jade Amulet":"IK","Rune of Parrying":"DH:1","Master Rune of Adamant":"M3:9","Rune of Preservation":"IK IW","Effigy of Mork":"DH:1","Necklace of Blessed Teef":"JA:1","Armour of the Damned":"QA","Crimson Armour of Dargan":"IW","Mighty Serpent's Scalemail":"SF","Talisman of the Carrion Crow":"PO","Talisman of the Soaring Eagle":"WC:5","Blessings of the Oak":"IK IW","Blessings of the Ash":"GD:1 QH","Blessings of the Willow":"WC:5","Armour of the Ages":"QW","The Golden Shield":"QH","Armour of Stars":"IK","Dragon Helm":"WF:6","The White Cloak":"WF:3","The Blackened Plate":"WF:3","The Mask of the Furnace":"WF:3","Rune of the Furnace":"WF:3","Aura of Quetzl":"DH:1","Shield of Ghrond":"DS:1","Warpstone Amulet":"WN:4","Skull of the Unicorn Lord":"WC:5","The Griffon Helm":"IK","Guardian Feng Shi Bo":"DH:1","Daemonic Robes":"N2","Mountaineater":"N2","Glamourweave":"BG","Allure of Slaanesh":"BG","Beguile":"BG","Crystal of Kunlan":"WD:5","Jade Armour of Beichai":"WD:5 AA:4","Armour of Khorne":"WD:5 AA:5","Shield of Nan-Gau":"AVx:2","An Annoyance of Netlings":"DHd:1",
+"Bedazzling Helm":"DH:1","Armour of Dark Faith":"JA:9","The Armour of Fate":"JA:9","Enchanted Shield":"WN:6","Dawnstone":"JA:1","Icon of Fortitude":"IW","Ironhide Talisman":"QS","Iron-rimmed Shield":"XA:1","Gromril Great Helm":"JA:1","Anointed Armour":"IK IW","Dragonhide Cloak":"IK IW","Mantle of the Damsel Elena":"IO","Sirienne's Locket":"IW","Armour of Fortune":"IK","Jade Amulet":"IK","Rune of Parrying":"DH:1","Master Rune of Adamant":"M3:9","Rune of Preservation":"IK IW","Effigy of Mork":"DH:1","Necklace of Blessed Teef":"JA:1","Armour of the Damned":"QA","Crimson Armour of Dargan":"IW","Mighty Serpent's Scalemail":"SF","Talisman of the Carrion Crow":"PO","Talisman of the Soaring Eagle":"WC:5","Blessings of the Oak":"IK IW","Blessings of the Ash":"GD:1 QH","Blessings of the Willow":"WC:5","Armour of the Ages":"QW","The Golden Shield":"QH","Armour of Stars":"IK","Dragon Helm":"WF:6","The White Cloak":"WF:3","The Blackened Plate":"WF:3","The Mask of the Furnace":"WF:3","Rune of the Furnace":"WF:3","Aura of Quetzl":"DH:1","Shield of Ghrond":"DS:1","Warpstone Amulet":"WN:4","Skull of the Unicorn Lord":"WC:5","The Griffon Helm":"IK","Guardian Feng Shi Bo":"DH:1","Daemonic Robes":"N2","Daemon-Flesh":"N2","Mountaineater":"N2","Glamourweave":"BG","Allure of Slaanesh":"BG","Beguile":"BG","Crystal of Kunlan":"WD:5","Jade Armour of Beichai":"WD:5 AA:4","Armour of Khorne":"WD:5 AA:5","Shield of Nan-Gau":"AVx:2","An Annoyance of Netlings":"DHd:1",
 "Slug-skin":"u DH:1","A Resplendence of Luminescents":"u MA","A Blight of Terrors":"u TE","Shield of the Gorgon":"u E6:1","Shield of Ptra":"u E1:1","A Befuddlement of Mischiefs":"u E1:1 E5:1","A Murder of Spites":"u ED:D3;2;1","A Lamentation of Despairs":"u E9:1","The Seal of Parravon":"HX:3","Virtue of Stoicism":"u JB","Virtue of the Penitent":"UB","Virtue of Duty":"u CR:1","Virtue of the Joust":"JW:9","Virtue of Confidence":"JHd:9","Virtue of Knightly Temper":"HAc:*",
 "Errantry Banner":"u M2c:1","Valorous Standard":"u 3B","The Banner of the Resolute Dead":"u 3B","Banner of the Steadfast":"u KF","Totem of Wrath":"u PAc:1 JWc:1","Razor Standard":"u AB:2","The Blazing Banner":"u FL","War Banner":"u CR:1","Banner of Renown":"u CR:1","Monster Hunter's Tapestry":"u NS","Griffon Standard":"u KR","Tapestry of Sigmar's Triumph":"u JWf:1","Icon of Morr":"u FE","The Banner of the Free State of Nuln":"u SB","Master Rune of Skalf Blackhammer":"WX:2","Master Rune of Dragon Slaying":"WM:2","Master Rune of Slaying":"WM:3","Master Rune of Swiftness":"SF","Rune of Courage":"u AF","Master Rune of Stromni Redbeard":"u CR:1","Rune of Battle":"u CR:1","Stalwart Rune":"u CR:1","Rune of the Reckless":"FZ TH:1 DH:-1","Rune of the Hateful":"HA:*","Rune of the Dauntless":"JHd:9","Rune of Blazing Fury":"FL","Grudge Rune":"JH:1",
 "The Big Red Raggedy Flag":"u CR:1","Da Angry Ladz Flag":"u FZ","Da Banner of Butchery":"u M2c:1","Grisly Trophy Rack":"u E7:1","'Eadbuttin' 'At":"IH:1 IA:2","Da Boss' Trophy Rack":"u FEc CRc:1","Manbane Standard":"u E7:1","Doom Totem":"u E7:1","Banner of Rage":"u FZ","Sea Raider's Crest":"u FE","Helm of Many Eyes":"SF","Enchanting Aura":"u XF","Gouge-tusks":"PA:1","Poisonous Slime":"PO","Many-limbed Fiend":"XA:1","Unnatural Fortitude":"u M3:1","Dark Hearts":"u E7:1","Enhanced Reflexes":"u M5:2","Gnarled Hide":"u AV:1","Death Mask of Kharnutt":"TE","Royal Standard of Settra":"u TE","Sigil of Centuries":"u E5:1","Icon of Rulership":"IA:2","Helm of the Hunt":"M1c:1 M6c:1","Banner of the Wildwood":"u FE","Banner of the Wild Hunt":"u CR:1","Wraithstone":"u E7:1","Crown of Antlers":"AB:1 IH:D3 IA:2",
-"Battle Banner":"u CR:D3","Lion Standard":"u AF","The Cloak of Beards":"TE","Warden of Saphery":"KB","Chracian Hunter":"SB","Shroud of the Ancestor":"u HA:4","Skavenpelt Banner":"u FZ HA:12","Totem of Prophecy":"u FE","Harrowing Scrutiny":"TE","Higher State of Mind":"ET","Cloak of Mist & Shadows":"ET","Robes of Phakth":"ET","Banner of Nagarythe":"u CR:1","Standard of Slaughter":"u CRc:D3","Banner of Har Ganeth":"u PA:1","Pearl of Infinite Bleakness":"u IP","Dragonhide Banner":"u JH:1 FL","Daemon-Slayer Scars":"TE","Jade Lion":"u JF","Golden Lion":"u JF","Grand Banner of Superiority":"u CR:D3","Dwarf Hide Banner":"u HA:4 SB","Drakenhof Banner":"u GD:1","The Screaming Banner":"u 4F","Banner of Unholy Victory":"u CR:D3","Skull Totem":"u FCr","Standard of Seeping Decay":"u JW:1","Soporific Musk":"u XF","Banner of Acquiescence":"u E1:D3 E5:D3","Banner of Change":"u ED:3D6;2;0","Supernatural Horror":"TE","Aspect of the Hound":"u JH:1","Aspect of the Boar":"PAc:1 IH:1","Aspect of the Cat":"AB:1 JHd:9","Eternal Kindred":"u JH:1","Wild Rider Kindred":"FZ FC","Standard of Wei-Jin":"u FE E9:1","Banner of the Dragon's Wrath":"u FL IH:1","The Jade Banner":"u CR:2","The Shroud of Shiyama":"u FE","Banner of the Bastion":"u SW","Spirit Lantern":"TE","Crown of Horns (Beastmen)":"u SB","Order of the White Wolf":"FC","Order of the Fiery Heart":"M5f:1","Order of the Blazing Sun":"FL",
+"Battle Banner":"u CR:D3","Lion Standard":"u AF","The Cloak of Beards":"TE","Warden of Saphery":"KB","Chracian Hunter":"SB","Shroud of the Ancestor":"u HA:4","Skavenpelt Banner":"u FZ HA:12","Totem of Prophecy":"u FE","Harrowing Scrutiny":"TE","Higher State of Mind":"ET","Higher State of Consciousness":"ET","Cloak of Mist & Shadows":"ET","Robes of Phakth":"ET","Banner of Nagarythe":"u CR:1","Standard of Slaughter":"u CRc:D3","Banner of Har Ganeth":"u PA:1","Pearl of Infinite Bleakness":"u IP","Dragonhide Banner":"u JH:1 FL","Daemon-Slayer Scars":"TE","Jade Lion":"u JF","Golden Lion":"u JF","Grand Banner of Superiority":"u CR:D3","Dwarf Hide Banner":"u HA:4 SB","Drakenhof Banner":"u GD:1","The Screaming Banner":"u 4F","Banner of Unholy Victory":"u CR:D3","Skull Totem":"u FCr","Standard of Seeping Decay":"u JW:1","Soporific Musk":"u XF","Banner of Acquiescence":"u E1:D3 E5:D3","Banner of Change":"u ED:3D6;2;0","Supernatural Horror":"TE","Aspect of the Hound":"u JH:1","Aspect of the Boar":"PAc:1 IH:1","Aspect of the Cat":"AB:1 JHd:9","Eternal Kindred":"u JH:1","Wild Rider Kindred":"FZ FC","Standard of Wei-Jin":"u FE E9:1","Banner of the Dragon's Wrath":"u FL IH:1","The Jade Banner":"u CR:2","The Shroud of Shiyama":"u FE","Banner of the Bastion":"u SW","Spirit Lantern":"TE","Crown of Horns (Beastmen)":"u SB","Order of the White Wolf":"FC","Order of the Fiery Heart":"M5f:1","Order of the Blazing Sun":"FL",
 "Paymaster's Coin":"JH:9","Orion's Favour":"JH:9 JW:9","Vermilion Quills":"JH:9 JW:9","Ring of Fortune":"JW:9","Potion of Fervour":"M6:D3","Potion of Strength":"M2:D3","Potion of Toughness":"M3:D3","Potion of Speed":"M5:D3","Elixir of Power":"M2:1 M5:1 M6:1","Potion of Foolhardiness":"IP","Fistful of Laurels":"u JB","Gem of Courage":"u 3B","Helm of Courage":"u JB","Skavenbrew":"u FZ","Horn of the Wild Hunt":"u FZ","Skalm":"M3:1"};
 const XO=new Set(["Helm of Courage","Horn of the Wild Hunt"]),once=x=>!!(x[5]&&x[5].u)||XO.has(x[0]),xic=(x,u)=>{const t=XI[x[0]];if(!t||once(x)&&!S.q.ou)return'';return t.startsWith('u ')==!!u?t.replace(/^u /,''):''};
 // codes qui s'ajoutent, et codes dont on garde le plus petit
@@ -1661,7 +1698,7 @@ const rdel=()=>act(()=>{if(S.rg[rs])S.rg.splice(rs,1);else S.rg=[];rs=-1});
 const setw=w=>{const cx=view.x+view.w/2,cy=view.y+view.w*TH/TW/2;view.w=Math.max(12,Math.min(TW,w));place(cx,cy)};
 const place=(cx,cy)=>{view.x=Math.max(0,Math.min(TW-view.w,cx-view.w/2));view.y=Math.max(0,Math.min(TH-view.w*TH/TW,cy-view.w*TH/TW/2))};
 let dr=null;const B=$('board');
-B.addEventListener('pointerdown',e=>{B.focus({preventScroll:true});const p=pt(e);let g=e.target.closest('[data-c]')||e.target.closest('[data-u]')||e.target.closest('[data-m]')||e.target.closest('[data-t]');B.setPointerCapture(e.pointerId);
+B.addEventListener('pointerdown',e=>{B.focus({preventScroll:true});const p=pt(e);if(CGP){CGP=0;const o=cur(),q=o&&onb().filter(q=>foe(q)!=foe(o)).map(q=>[gap(fp(q),[[p,p]]),q]).sort((a,b)=>a[0]-b[0])[0];if(q&&q[0]<=16*px())cgs(o,{t:q[1].id});return draw()}let g=e.target.closest('[data-c]')||e.target.closest('[data-u]')||e.target.closest('[data-m]')||e.target.closest('[data-t]');B.setPointerCapture(e.pointerId);
 const hg=!pend&&!rul&&(e.target.closest('[data-g]')||e.target.closest('[data-ry]')&&document.elementsFromPoint(e.clientX,e.clientY).map(x=>x.closest('[data-g]')).find(Boolean));if(hg){const t=cur();if(hg.dataset.g[0]=='u'){const l=lay(t);dr={k:'gu',g:hg.dataset.g,p,snap:JSON.stringify(S),mv:0,o:{x:t.x,y:t.y,r:t.r,W:l.W,H:l.H,W0:l.W0,H0:l.H0,w:cus(t)?Math.max(1,Math.min(30,l.tot,Math.round((l.W+l.s)/l.b))):l.w,w1:t.w,cu:cus(t),gp:t.gp||1,tot:l.tot,b:l.b,d:l.d,s:l.s}};return board()}dr={k:'gr',g:hg.dataset.g,z:rpiv()?rgrip(t,px())[1]:grips(t,px())[2],x:t.x,y:t.y,p,snap:JSON.stringify(S),mv:0};return}
 const ry=!pend&&!rul&&e.target.closest('[data-ry]');if(ry){const[i,z]=ry.dataset.ry.split(',').map(Number),on=rsel&&rsel[0]==i&&rsel[1]==z,un=document.elementsFromPoint(e.clientX,e.clientY).map(x=>x.closest('[data-c],[data-u],[data-m]')).find(Boolean);
 if(on||!un){rsel=[i,z];rs=-1;dr={k:'ry',p,snap:JSON.stringify(S),mv:0};return board()}g=un}rsel=null;
@@ -1683,7 +1720,7 @@ if(dr.z<0){a=Math.max(-Math.min(o[0],o[2]),Math.min(TW-Math.max(o[0],o[2]),a));b
 S.rg[dr.i]=o.map((v,j)=>dr.z<0||(j>>1)==dr.z?cl(v+(j%2?b:a),j%2?TH:TW):v);return board()}
 if(!dr.mv&&Math.hypot(p[0]-dr.p[0],p[1]-dr.p[1])<5*px())return;const o=cur();
 if(!dr.mv){dr.mv=1;hist.push(dr.snap);fut=[];if(sel[0]=='c'){if(o.host)dr.from=[o.host,o.x,o.y,o.r];leave(o)}dr.o=[o.x-dr.p[0],o.y-dr.p[1]];dr.G=sel[0]=='u'?grpof(o):[]}
-o.x=p[0]+dr.o[0];o.y=p[1]+dr.o[1];clamp(o);if(sel[0]=='u'||sel[0]=='c'&&alone(o)){lv=1;const G=dr.G??=[];free(G,()=>settle(o));carry(o,G);lv=0}board();zinfo();tinfo();if(sel[0]!='t'){aura();calc()}});
+o.x=p[0]+dr.o[0];o.y=p[1]+dr.o[1];clamp(o);if(sel[0]=='m')delete o.v;if(sel[0]=='u'||sel[0]=='c'&&alone(o)){lv=1;const G=dr.G??=[];free(G,()=>settle(o));carry(o,G);lv=0}board();zinfo();tinfo();if(sel[0]!='t'){aura();calc()}});
 const up=e=>{if(!dr)return;if(dr.k=='pan'&&e.type=='pointerup'&&Math.hypot(e.clientX-dr.cx,e.clientY-dr.cy)<5){dr=null;psh=null;if(sel||rsel){sel=null;rsel=null;save()}return draw()}if(dr.k=='rul'){dr=null;if(e.type=='pointercancel'){rl=null;return board()}const p=pt(e);if(Math.hypot(p[0]-rl[0],p[1]-rl[1])<8*px()){pend=1;return board()}return rend(p)}if(dr.k=='gu'&&dr.mv&&hist.length&&(dr.o.cu?cus(cur()):cur().w==dr.o.w)&&(cur().gp||1)==dr.o.gp&&hist.at(-1)==dr.snap)hist.pop();if((dr.k=='gu'||dr.k=='gr'&&rpiv())&&dr.mv)landed(cur(),dr.G);if(dr.k=='rm'||dr.k=='gr'||dr.k=='gu'||dr.k=='ry'){dr=null;save();return draw()}if(dr.k=='mv'&&dr.mv){const o=cur(),z=dr.from&&aim(o,dr.from[0]);if(z){o.host=dr.from[0];o.x=dr.from[1];o.y=dr.from[2];o.r=dr.from[3];S.ac=o.id;const n=seat(o,z.t);if(!n&&hist.at(-1)==dr.snap)hist.pop()}else if(sel[0]=='c'&&!alone(o)){const u=S.u.find(u=>foe(u)==foe(o)&&joinable(u)&&fp(u).some(P=>ins([o.x,o.y],P)));if(u&&!mayjoin(o,u))aside(o,u);else if(u){const a=-u.r*Math.PI/180,x=o.x-u.x,y=o.y-u.y;join(o,u,x*Math.cos(a)-y*Math.sin(a))}}if(sel[0]!='t'&&sel[0]!='m')landed(o.host?gu(o.host):o,dr.G);save()}else if(dr.k=='mv')save();dr=null;draw()};
 {let z0=null;B.addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;if(dr||rul||e.buttons)return zoff();zshow(e,7)});B.addEventListener('pointerleave',e=>{if(e.pointerType!='touch')zoff()});addEventListener('scroll',zoff,{passive:true});
 B.addEventListener('pointerdown',e=>{zoff();z0=e.pointerType=='touch'&&!rul&&!e.target.closest('.u')?[e.clientX,e.clientY]:null});addEventListener('pointerdown',e=>{if(!B.contains(e.target))zoff()});B.addEventListener('pointerup',e=>{const z=z0;z0=null;if(z&&Math.hypot(e.clientX-z[0],e.clientY-z[1])<8)setTimeout(()=>zshow(e,14))})}
@@ -1693,7 +1730,7 @@ function doit(a){const o=cur();if(!o)return;act(()=>{const t=o.host?gu(o.host):o
 if(a=='r-'||a=='r+')mvgrp(t,()=>{t.r=(t.r+(a=='r+'?15:345))%360});if(a=='face')t.r=(t.r+180)%360;
 if(a=='dup'&&(LIBRE||sel[0]=='t'||sel[0]=='m')){const n=JSON.parse(JSON.stringify(o));n.id=nid++;if(sel[0]=='t')delete n.g;if(sel[0]=='t')S.tr.push(n);else if(sel[0]=='m')S.mk.push(n);else if(sel[0]=='c'){leave(o.host?(n.host=null,Object.assign(n,{x:t.x,y:t.y}),n):n);n.gen=n.bsb=n.ban=0;S.c.push(n)}else S.u.push(n);n.x+=3;n.y+=3;clamp(n);pick(sel[0],n.id)}
 if(a=='del'){if(sel[0]=='t')S.tr=S.tr.filter(t=>t!=o);else if(sel[0]=='m')S.mk=S.mk.filter(t=>t!=o);else if(sel[0]=='u'){for(const c of S.c)if(c.host==o.id)leave(c);S.u=S.u.filter(u=>u!=o)}else S.c=S.c.filter(c=>c!=o);sel=null}})}
-B.addEventListener('keydown',e=>{if(e.key=='Escape'&&rul){if(rl){rl=null;pend=0;board()}else rmode(false);return}{const g=ryg(),d={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5}[e.key];if(g&&d&&!e.ctrlKey&&!e.metaKey){e.preventDefault();return act(()=>ryset(g,(rya(g)??g.t)+d))}if(g&&e.key=='Escape'){rsel=null;return board()}if(g&&(e.key=='Delete'||e.key=='Backspace')){e.preventDefault();return ryauto()}}if((e.key=='Delete'||e.key=='Backspace')&&S.rg[rs]){e.preventDefault();return rdel()}const o=cur(),m={ArrowLeft:[-.5,0],ArrowRight:[.5,0],ArrowUp:[0,-.5],ArrowDown:[0,.5]}[e.key];if(!o||e.ctrlKey||e.metaKey)return;if(m){e.preventDefault();act(()=>{const t=o.host?gu(o.host):o;mvgrp(t,()=>{t.x+=m[0];t.y+=m[1];clamp(t)})})}else if(e.key.toLowerCase()=='r')doit('r+');else if(e.key=='Delete'||e.key=='Backspace'){e.preventDefault();doit('del')}});
+B.addEventListener('keydown',e=>{if(e.key=='Escape'&&CGP){CGP=0;return draw()}if(e.key=='Escape'&&rul){if(rl){rl=null;pend=0;board()}else rmode(false);return}{const g=ryg(),d={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5}[e.key];if(g&&d&&!e.ctrlKey&&!e.metaKey){e.preventDefault();return act(()=>ryset(g,(rya(g)??g.t)+d))}if(g&&e.key=='Escape'){rsel=null;return board()}if(g&&(e.key=='Delete'||e.key=='Backspace')){e.preventDefault();return ryauto()}}if((e.key=='Delete'||e.key=='Backspace')&&S.rg[rs]){e.preventDefault();return rdel()}const o=cur(),m={ArrowLeft:[-.5,0],ArrowRight:[.5,0],ArrowUp:[0,-.5],ArrowDown:[0,.5]}[e.key];if(!o||e.ctrlKey||e.metaKey)return;if(m){e.preventDefault();act(()=>{const t=o.host?gu(o.host):o;mvgrp(t,()=>{t.x+=m[0];t.y+=m[1];clamp(t);if(sel[0]=='m')delete t.v})})}else if(e.key.toLowerCase()=='r')doit('r+');else if(e.key=='Delete'||e.key=='Backspace'){e.preventDefault();doit('del')}});
 const undo=(f,t)=>{if(!f.length)return;S.sel=sel;t.push(JSON.stringify(S));load(f.pop());save();draw()};
 addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){const k=e.key.toLowerCase();if(k=='z'){e.preventDefault();e.shiftKey?undo(fut,hist):undo(hist,fut)}if(k=='y'){e.preventDefault();undo(fut,hist)}}});
 $('undo').onclick=()=>undo(hist,fut);$('redo').onclick=()=>undo(fut,hist);
@@ -1703,7 +1740,7 @@ $('preset').onchange=e=>{const v=e.target.value;if(!v)return;mark();dqback();con
 $('dz').innerHTML='<option value="">Aucune</option>'+[['Parties normales',k=>k[0]!='b'],['Battle March',k=>k[0]=='b']].map(([l,f])=>`<optgroup label="${l}">${opt(Object.entries(D).filter(([k])=>k&&f(k)).map(([k,v])=>[k,v[0]]))}</optgroup>`).join('');
 $('tz').innerHTML=opt([...Object.entries(TB),['x','Personnalisée (non réglementaire)']]);$('tz').onchange=e=>{const v=e.target.value;if(v=='x')act(()=>{S.tc=1;dims()});else resize(v,0)};
 $('tzo').onchange=()=>{const n=(i,b)=>Math.max(30,Math.min(b,Math.round(+$(i).value)||30));resize(n('tz-w',240)+'x'+n('tz-h',120),1)};
-function resize(v,tc){const a=TW,b=TH,s=small();act(()=>{S.tb=v;S.tc=tc;dims();const X=(TW-a)/2,Y=(TH-b)/2;for(const o of[...S.u,...S.c,...S.tr,...S.mk]){o.x+=X;o.y+=Y;clamp(o)}S.rg=[];
+function resize(v,tc){const a=TW,b=TH,s=small();act(()=>{S.tb=v;S.tc=tc;dims();const X=(TW-a)/2,Y=(TH-b)/2;for(const o of[...S.u,...S.c,...S.tr,...S.mk]){o.x+=X;o.y+=Y;clamp(o);delete o.v}S.rg=[];
 if(S.dz&&small()!=s){const o=S.dz;S.dz=small()?'bp':'gl';face(o)}const inT=t=>t.x>0&&t.y>0&&t.x<TW&&t.y<TH;for(const c of chains())if(!c.g.some(x=>inT(x.t)))clamp(c.g[0].t);S.tr=S.tr.filter(t=>RV(t)?t.x>=0&&t.y>=0&&t.x<=TW&&t.y<=TH:tpol(t).every(p=>p[0]>=0&&p[1]>=0&&p[0]<=TW&&p[1]<=TH));if(sel&&!cur())sel=null;setw(TW);if(S.dz)deploy()})}
 $('tsel').innerHTML=[['Décors',0],['Décors spéciaux',1]].map(([l,q])=>`<optgroup label="${l}">${opt(Object.entries(DK).filter(([,v])=>+!!v[7]==q).map(([k,v])=>[k,v[0]]))}</optgroup>`).join('');
 const tput=(k,o={})=>act(()=>{const d=DK[k],t={id:nid++,k,x:TW/2,y:TH/2,w:d[1],h:d[2],r:0,e:d[4],...o};if(RV(t)){radd(t);S.tr.push(t);S.tl=0;sel=['t',t.id];return}const n0=tcheck(S.tr).length;let b=1e9,b2=1e9,alt=null;for(let x=2;x<TW-1;x++)for(let y=2;y<TH-1;y++){const q=Math.hypot(x-TW/2,y-TH/2);if(q>=b)continue;const c={...t,x,y};if(!S.tr.every(z=>pd(tpol(z),tpol(c))>0))continue;if(tcheck([...S.tr,c]).length<=n0){b=q;t.x=x;t.y=y}else if(q<b2){b2=q;alt=[x,y]}}if(b>1e8&&alt)[t.x,t.y]=alt;S.tr.push(t);S.tl=0;sel=['t',t.id]});

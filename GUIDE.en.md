@@ -122,6 +122,8 @@ Dispelling, losses suffered before the combat and rules that need a player's cho
 | Change the frontage or ranks | Drag a side handle or the rear one |
 | Join a character to a unit | Drop them on the unit, in the place you want |
 | Swap two characters | Drag one onto the other in the front rank |
+| Place a template | Select the enemy, then the **Template** button: the panel counts the hits and rolls for scatter |
+| Know your charge odds | Select your unit, then **Charge odds** in its panel |
 | Measure a distance | **Ruler** button, then draw on the map |
 | Turn a radius | Drag the end of the radius |
 | Deselect everything | Click in an empty space |

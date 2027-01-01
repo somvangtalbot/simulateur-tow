@@ -122,6 +122,8 @@ La dissipation, les pertes subies avant le combat et les règles qui demandent u
 | Changer le front ou les rangs | Tirez une poignée de côté ou celle de l'arrière |
 | Faire rejoindre un personnage | Déposez-le sur l'unité, à la place voulue |
 | Échanger deux personnages | Glissez l'un sur l'autre au premier rang |
+| Poser un gabarit | Choisissez l'ennemi, puis bouton **Gabarit** : la fiche compte les touches et lance la déviation |
+| Connaître ses chances de charge | Choisissez votre unité, puis **Chances de charge** dans sa fiche |
 | Mesurer une distance | Bouton **Règle**, puis tracez sur la carte |
 | Orienter un rayon | Tirez le bout du rayon |
 | Tout désélectionner | Cliquez dans un espace vide |
